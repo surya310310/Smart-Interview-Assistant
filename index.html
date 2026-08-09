@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Interview Preparation Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ TOP BAR (mobile) ============ -->
+  <header class="topbar">
+    <button class="topbar__menu-btn" id="menuToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="topbar__brand">
+      <span class="brand-mark">SI</span>
+      <span class="brand-name">Smart Interview Prep</span>
+    </div>
+  </header>
+
+  <div class="app-shell">
+
+    <!-- ============ SIDEBAR NAVIGATION ============ -->
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar__brand">
+        <span class="brand-mark">SI</span>
+        <div>
+          <div class="brand-name">Smart Interview</div>
+          <div class="brand-sub">Preparation Assistant</div>
+        </div>
+      </div>
+
+      <ul class="nav-list">
+        <li><button class="nav-tab active" data-route="dashboard"><i class="ic ic-grid"></i>Dashboard</button></li>
+        <li><button class="nav-tab" data-route="practice"><i class="ic ic-book"></i>Practice</button></li>
+        <li><button class="nav-tab" data-route="quiz"><i class="ic ic-clock"></i>Quiz</button></li>
+        <li><button class="nav-tab" data-route="bookmarks"><i class="ic ic-flag"></i>Bookmarks</button></li>
+        <li><button class="nav-tab" data-route="progress"><i class="ic ic-chart"></i>Progress</button></li>
+      </ul>
+
+      <div class="sidebar__search">
+        <label for="globalSearch" class="sidebar__search-label">Search questions</label>
+        <input type="search" id="globalSearch" placeholder="e.g. loops, closures, DOM..." autocomplete="off">
+        <div id="searchResults" class="search-results"></div>
+      </div>
+
+      <div class="sidebar__footer">Practice with purpose.</div>
+    </nav>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ============ MAIN CONTENT ============ -->
+    <main class="main" id="main">
+
+      <!-- ---------- DASHBOARD ---------- -->
+      <section class="view active" id="view-dashboard">
+        <div class="view-head">
+          <div>
+            <p class="eyebrow">Overview</p>
+            <h1>Smart Interview Preparation Assistant</h1>
+            <p class="lede">Sharpen your fundamentals with role-based practice, timed quizzes, and a scorecard that keeps you honest.</p>
+          </div>
+        </div>
+
+        <div class="stat-grid" id="statGrid">
+          <div class="stat-card">
+            <span class="stat-label">Total Questions</span>
+            <span class="stat-value mono" id="statTotal">–</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Attempted</span>
+            <span class="stat-value mono" id="statAttempted">–</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Correct Answers</span>
+            <span class="stat-value mono" id="statCorrect">–</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Average Score</span>
+            <span class="stat-value mono" id="statAverage">–</span>
+          </div>
+        </div>
+
+        <div class="dashboard-lower">
+          <div class="readiness-card">
+            <h3>Readiness Gauge</h3>
+            <div class="gauge-wrap">
+              <svg viewBox="0 0 200 120" class="gauge">
+                <path class="gauge-track" d="M20,110 A80,80 0 0,1 180,110" />
+                <path class="gauge-fill" id="gaugeFill" d="M20,110 A80,80 0 0,1 180,110" />
+              </svg>
+              <div class="gauge-readout">
+                <span class="mono" id="gaugeValue">0%</span>
+                <span class="gauge-caption">avg. accuracy</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-card">
+            <h3>Jump back in</h3>
+            <p>Pick where you left off, or start something new.</p>
+            <div class="cta-buttons">
+              <button class="btn btn-primary" data-route="practice">Start Practice</button>
+              <button class="btn btn-secondary" data-route="quiz">Take Quiz</button>
+              <button class="btn btn-ghost" data-route="progress">View Progress</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- PRACTICE: ROLE SELECT ---------- -->
+      <section class="view" id="view-practice">
+        <div class="view-head">
+          <p class="eyebrow">Practice Mode</p>
+          <h1>Choose a role</h1>
+          <p class="lede">Pick the track you're preparing for. You can switch anytime.</p>
+        </div>
+        <div class="card-grid" id="roleGridPractice"></div>
+      </section>
+
+      <!-- ---------- PRACTICE: TOPIC SELECT ---------- -->
+      <section class="view" id="view-practice-topics">
+        <div class="view-head">
+          <button class="back-link" data-back="practice">&larr; Back to roles</button>
+          <p class="eyebrow" id="practiceRoleLabel">Role</p>
+          <h1>Choose a topic</h1>
+        </div>
+        <div class="card-grid" id="topicGridPractice"></div>
+      </section>
+
+      <!-- ---------- PRACTICE: QUESTION VIEW ---------- -->
+      <section class="view" id="view-practice-session">
+        <div class="session-head">
+          <button class="back-link" data-back="practice-topics">&larr; End practice</button>
+          <span class="session-tag mono" id="practiceProgressTag">Q 1 / 10</span>
+        </div>
+        <div class="question-card" id="practiceCard">
+          <p class="q-meta" id="practiceMeta"></p>
+          <h2 class="q-text" id="practiceQuestionText"></h2>
+          <div class="options" id="practiceOptions"></div>
+          <div class="feedback" id="practiceFeedback"></div>
+          <div class="q-actions">
+            <button class="btn btn-ghost" id="practiceBookmarkBtn">☆ Bookmark this question</button>
+            <div class="q-actions-right">
+              <button class="btn btn-primary" id="practiceSubmitBtn">Submit Answer</button>
+              <button class="btn btn-secondary" id="practiceNextBtn" hidden>Next Question</button>
+            </div>
+          </div>
+        </div>
+        <div class="empty-state" id="practiceEmptyState" hidden>
+          <p>No questions available for this topic yet.</p>
+        </div>
+      </section>
+
+      <!-- ---------- QUIZ: ROLE SELECT ---------- -->
+      <section class="view" id="view-quiz">
+        <div class="view-head">
+          <p class="eyebrow">Quiz Mode</p>
+          <h1>Choose a role</h1>
+          <p class="lede">Ten timed questions, one topic. Let's see where you stand.</p>
+        </div>
+        <div class="card-grid" id="roleGridQuiz"></div>
+      </section>
+
+      <!-- ---------- QUIZ: TOPIC SELECT ---------- -->
+      <section class="view" id="view-quiz-topics">
+        <div class="view-head">
+          <button class="back-link" data-back="quiz">&larr; Back to roles</button>
+          <p class="eyebrow" id="quizRoleLabel">Role</p>
+          <h1>Choose a topic</h1>
+        </div>
+        <div class="card-grid" id="topicGridQuiz"></div>
+      </section>
+
+      <!-- ---------- QUIZ: SESSION ---------- -->
+      <section class="view" id="view-quiz-session">
+        <div class="session-head">
+          <button class="back-link" data-back="quiz-topics">&larr; Quit quiz</button>
+          <div class="session-head-right">
+            <span class="session-tag mono" id="quizProgressTag">Q 1 / 10</span>
+            <span class="timer mono" id="quizTimer">00:30</span>
+          </div>
+        </div>
+        <div class="question-card" id="quizCard">
+          <p class="q-meta" id="quizMeta"></p>
+          <h2 class="q-text" id="quizQuestionText"></h2>
+          <div class="options" id="quizOptions"></div>
+          <div class="q-actions">
+            <div></div>
+            <div class="q-actions-right">
+              <button class="btn btn-primary" id="quizSubmitBtn">Submit Answer</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- QUIZ: RESULT ---------- -->
+      <section class="view" id="view-quiz-result">
+        <div class="result-card">
+          <p class="eyebrow" id="resultMessage">Great effort!</p>
+          <h1 class="mono" id="resultScore">8/10</h1>
+          <p class="result-percentage mono" id="resultPercentage">80%</p>
+          <div class="result-breakdown">
+            <div><span class="mono" id="resultCorrect">8</span><span>Correct</span></div>
+            <div><span class="mono" id="resultWrong">2</span><span>Wrong</span></div>
+            <div><span class="mono" id="resultTotal">10</span><span>Total</span></div>
+          </div>
+          <div class="cta-buttons">
+            <button class="btn btn-primary" id="retryQuizBtn">Retry Quiz</button>
+            <button class="btn btn-secondary" id="practiceAgainBtn">Practice Again</button>
+            <button class="btn btn-ghost" data-route="dashboard">Back to Dashboard</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- BOOKMARKS ---------- -->
+      <section class="view" id="view-bookmarks">
+        <div class="view-head">
+          <p class="eyebrow">Saved</p>
+          <h1>Bookmarked Questions</h1>
+          <p class="lede">Questions you flagged as tricky. Revisit them whenever you like.</p>
+        </div>
+        <div class="bookmark-actions" id="bookmarkActions" hidden>
+          <button class="btn btn-primary" id="practiceBookmarksBtn">Practice Bookmarked Questions</button>
+        </div>
+        <div class="bookmark-list" id="bookmarkList"></div>
+        <div class="empty-state" id="bookmarkEmptyState" hidden>
+          <p>No bookmarks yet. Tap the star on any practice question to save it here.</p>
+        </div>
+      </section>
+
+      <!-- ---------- BOOKMARK PRACTICE SESSION ---------- -->
+      <section class="view" id="view-bookmark-session">
+        <div class="session-head">
+          <button class="back-link" data-back="bookmarks">&larr; End session</button>
+          <span class="session-tag mono" id="bookmarkProgressTag">Q 1 / 5</span>
+        </div>
+        <div class="question-card" id="bookmarkCard">
+          <p class="q-meta" id="bookmarkMeta"></p>
+          <h2 class="q-text" id="bookmarkQuestionText"></h2>
+          <div class="options" id="bookmarkOptions"></div>
+          <div class="feedback" id="bookmarkFeedback"></div>
+          <div class="q-actions">
+            <button class="btn btn-ghost" id="bookmarkRemoveBtn">✕ Remove bookmark</button>
+            <div class="q-actions-right">
+              <button class="btn btn-primary" id="bookmarkSubmitBtn">Submit Answer</button>
+              <button class="btn btn-secondary" id="bookmarkNextBtn" hidden>Next Question</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- PROGRESS ---------- -->
+      <section class="view" id="view-progress">
+        <div class="view-head">
+          <p class="eyebrow">Analytics</p>
+          <h1>Your Progress</h1>
+          <p class="lede">A running record of every quiz you've completed.</p>
+        </div>
+
+        <div class="stat-grid">
+          <div class="stat-card">
+            <span class="stat-label">Total Quizzes</span>
+            <span class="stat-value mono" id="progTotalQuizzes">–</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Average Score</span>
+            <span class="stat-value mono" id="progAverage">–</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Best Score</span>
+            <span class="stat-value mono" id="progBest">–</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Accuracy</span>
+            <span class="stat-value mono" id="progAccuracy">–</span>
+          </div>
+        </div>
+
+        <h3 class="section-title">Attempt History</h3>
+        <div class="history-table-wrap">
+          <table class="history-table" id="historyTable">
+            <thead>
+              <tr><th>Date</th><th>Role</th><th>Topic</th><th>Mode</th><th>Score</th><th>%</th></tr>
+            </thead>
+            <tbody id="historyTableBody"></tbody>
+          </table>
+          <div class="empty-state" id="historyEmptyState" hidden>
+            <p>No attempts recorded yet. Complete a quiz to see it here.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ============ TOAST ============ -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

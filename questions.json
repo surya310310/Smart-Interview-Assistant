@@ -1,0 +1,3302 @@
+{
+  "python": {
+    "basics": [
+      {
+        "id": 1,
+        "question": "What is Python?",
+        "options": [
+          "Programming Language",
+          "Database",
+          "Operating System",
+          "Web Browser"
+        ],
+        "answer": "Programming Language",
+        "explanation": "Python is a high-level, general-purpose programming language."
+      },
+      {
+        "id": 2,
+        "question": "Who created Python?",
+        "options": [
+          "Guido van Rossum",
+          "James Gosling",
+          "Dennis Ritchie",
+          "Bjarne Stroustrup"
+        ],
+        "answer": "Guido van Rossum",
+        "explanation": "Python was created by Guido van Rossum and first released in 1991."
+      },
+      {
+        "id": 3,
+        "question": "Which of the following is used to define a block of code in Python?",
+        "options": [
+          "Indentation",
+          "Curly braces",
+          "Semicolons",
+          "Parentheses"
+        ],
+        "answer": "Indentation",
+        "explanation": "Python uses indentation, not braces, to define code blocks."
+      },
+      {
+        "id": 4,
+        "question": "What is the correct file extension for Python files?",
+        "options": [
+          ".py",
+          ".pt",
+          ".pyt",
+          ".python"
+        ],
+        "answer": ".py",
+        "explanation": "Python source files use the .py extension."
+      },
+      {
+        "id": 5,
+        "question": "Which keyword is used to create a function in Python?",
+        "options": [
+          "def",
+          "function",
+          "func",
+          "define"
+        ],
+        "answer": "def",
+        "explanation": "The 'def' keyword is used to define a function in Python."
+      },
+      {
+        "id": 6,
+        "question": "How do you write a single-line comment in Python?",
+        "options": [
+          "# comment",
+          "// comment",
+          "/* comment */",
+          "<!-- comment -->"
+        ],
+        "answer": "# comment",
+        "explanation": "Single-line comments in Python start with the '#' symbol."
+      },
+      {
+        "id": 7,
+        "question": "Is Python case-sensitive?",
+        "options": [
+          "Yes",
+          "No",
+          "Only for variable names",
+          "Only for keywords"
+        ],
+        "answer": "Yes",
+        "explanation": "Python is a case-sensitive language, so 'Var' and 'var' are different identifiers."
+      },
+      {
+        "id": 8,
+        "question": "Which of these is a valid variable name in Python?",
+        "options": [
+          "_value1",
+          "1value",
+          "value-1",
+          "value 1"
+        ],
+        "answer": "_value1",
+        "explanation": "Variable names can start with a letter or underscore, but not a digit or contain spaces/hyphens."
+      },
+      {
+        "id": 9,
+        "question": "What is the output of print(type(10))?",
+        "options": [
+          "<class 'int'>",
+          "<class 'float'>",
+          "<class 'str'>",
+          "<class 'number'>"
+        ],
+        "answer": "<class 'int'>",
+        "explanation": "10 is a whole number, so its type is int."
+      },
+      {
+        "id": 10,
+        "question": "Which of the following is used to take input from the user in Python?",
+        "options": [
+          "input()",
+          "scan()",
+          "get()",
+          "read()"
+        ],
+        "answer": "input()",
+        "explanation": "The input() function reads a line of text entered by the user."
+      }
+    ],
+    "data_types": [
+      {
+        "id": 1,
+        "question": "Which of these is an immutable data type in Python?",
+        "options": [
+          "Tuple",
+          "List",
+          "Dictionary",
+          "Set"
+        ],
+        "answer": "Tuple",
+        "explanation": "Tuples are immutable, meaning their elements cannot be changed after creation."
+      },
+      {
+        "id": 2,
+        "question": "What data type is the result of 5 / 2 in Python 3?",
+        "options": [
+          "float",
+          "int",
+          "complex",
+          "str"
+        ],
+        "answer": "float",
+        "explanation": "In Python 3, the '/' operator always performs true division and returns a float."
+      },
+      {
+        "id": 3,
+        "question": "Which function is used to find the data type of a variable?",
+        "options": [
+          "type()",
+          "datatype()",
+          "typeof()",
+          "kind()"
+        ],
+        "answer": "type()",
+        "explanation": "The type() function returns the type of the given object."
+      },
+      {
+        "id": 4,
+        "question": "Which of the following is a mutable data type?",
+        "options": [
+          "List",
+          "Tuple",
+          "String",
+          "Integer"
+        ],
+        "answer": "List",
+        "explanation": "Lists are mutable, so their contents can be changed after creation."
+      },
+      {
+        "id": 5,
+        "question": "What is the data type of True in Python?",
+        "options": [
+          "bool",
+          "int",
+          "str",
+          "float"
+        ],
+        "answer": "bool",
+        "explanation": "True and False are boolean values, represented by the bool type."
+      },
+      {
+        "id": 6,
+        "question": "Which data type is used to store a sequence of characters?",
+        "options": [
+          "str",
+          "char",
+          "string",
+          "text"
+        ],
+        "answer": "str",
+        "explanation": "Python uses the 'str' type to represent text as a sequence of characters."
+      },
+      {
+        "id": 7,
+        "question": "What will type(3.14) return?",
+        "options": [
+          "<class 'float'>",
+          "<class 'int'>",
+          "<class 'double'>",
+          "<class 'decimal'>"
+        ],
+        "answer": "<class 'float'>",
+        "explanation": "Numbers with decimal points are of type float in Python."
+      },
+      {
+        "id": 8,
+        "question": "Which of these is an unordered collection of unique elements?",
+        "options": [
+          "Set",
+          "List",
+          "Tuple",
+          "String"
+        ],
+        "answer": "Set",
+        "explanation": "A set stores unique elements and does not maintain insertion order."
+      },
+      {
+        "id": 9,
+        "question": "What is the type of None in Python?",
+        "options": [
+          "NoneType",
+          "null",
+          "void",
+          "undefined"
+        ],
+        "answer": "NoneType",
+        "explanation": "None is a special constant representing absence of a value and its type is NoneType."
+      },
+      {
+        "id": 10,
+        "question": "Which data type would you use to store key-value pairs?",
+        "options": [
+          "dict",
+          "list",
+          "tuple",
+          "set"
+        ],
+        "answer": "dict",
+        "explanation": "Dictionaries store data as key-value pairs."
+      }
+    ],
+    "operators": [
+      {
+        "id": 1,
+        "question": "What is the output of 7 // 2 in Python?",
+        "options": [
+          "3",
+          "3.5",
+          "4",
+          "2"
+        ],
+        "answer": "3",
+        "explanation": "The '//' operator performs floor division, discarding the remainder."
+      },
+      {
+        "id": 2,
+        "question": "Which operator is used to check equality in Python?",
+        "options": [
+          "==",
+          "=",
+          "!=",
+          "==="
+        ],
+        "answer": "==",
+        "explanation": "The '==' operator compares two values for equality."
+      },
+      {
+        "id": 3,
+        "question": "What does the '**' operator do?",
+        "options": [
+          "Exponentiation",
+          "Multiplication",
+          "Modulus",
+          "Floor division"
+        ],
+        "answer": "Exponentiation",
+        "explanation": "The '**' operator raises a number to the power of another."
+      },
+      {
+        "id": 4,
+        "question": "What is the result of 10 % 3?",
+        "options": [
+          "1",
+          "3",
+          "0",
+          "10"
+        ],
+        "answer": "1",
+        "explanation": "The '%' operator returns the remainder of the division, 10 % 3 = 1."
+      },
+      {
+        "id": 5,
+        "question": "Which operator is used for logical AND in Python?",
+        "options": [
+          "and",
+          "&&",
+          "&",
+          "AND"
+        ],
+        "answer": "and",
+        "explanation": "Python uses the keyword 'and' for logical AND operations."
+      },
+      {
+        "id": 6,
+        "question": "What does the 'is' operator check?",
+        "options": [
+          "Object identity",
+          "Value equality",
+          "Type conversion",
+          "Membership"
+        ],
+        "answer": "Object identity",
+        "explanation": "'is' checks whether two variables point to the same object in memory."
+      },
+      {
+        "id": 7,
+        "question": "Which operator checks membership in a sequence?",
+        "options": [
+          "in",
+          "is",
+          "==",
+          "has"
+        ],
+        "answer": "in",
+        "explanation": "The 'in' operator checks if a value exists within a sequence like a list or string."
+      },
+      {
+        "id": 8,
+        "question": "What is the output of 2 ** 3?",
+        "options": [
+          "8",
+          "6",
+          "9",
+          "5"
+        ],
+        "answer": "8",
+        "explanation": "2 raised to the power of 3 equals 8."
+      },
+      {
+        "id": 9,
+        "question": "Which operator is used for bitwise OR?",
+        "options": [
+          "|",
+          "or",
+          "||",
+          "&"
+        ],
+        "answer": "|",
+        "explanation": "The '|' symbol performs a bitwise OR operation on integers."
+      },
+      {
+        "id": 10,
+        "question": "What does 'not' operator do in Python?",
+        "options": [
+          "Reverses a boolean value",
+          "Adds two numbers",
+          "Compares two values",
+          "Checks membership"
+        ],
+        "answer": "Reverses a boolean value",
+        "explanation": "The 'not' operator returns the opposite boolean value of its operand."
+      }
+    ],
+    "conditional_statements": [
+      {
+        "id": 1,
+        "question": "Which keyword is used for conditional branching in Python?",
+        "options": [
+          "if",
+          "when",
+          "case",
+          "check"
+        ],
+        "answer": "if",
+        "explanation": "The 'if' keyword starts a conditional statement in Python."
+      },
+      {
+        "id": 2,
+        "question": "Which keyword is used for an alternative condition in Python?",
+        "options": [
+          "elif",
+          "elseif",
+          "else if",
+          "elsif"
+        ],
+        "answer": "elif",
+        "explanation": "Python uses 'elif' as short for 'else if' to check additional conditions."
+      },
+      {
+        "id": 3,
+        "question": "What is the output of: if 0: print('yes') else: print('no')",
+        "options": [
+          "no",
+          "yes",
+          "Error",
+          "None"
+        ],
+        "answer": "no",
+        "explanation": "0 is treated as False in a boolean context, so the else block executes."
+      },
+      {
+        "id": 4,
+        "question": "Which of the following is a valid conditional operator?",
+        "options": [
+          ">=",
+          "=>",
+          "=<",
+          "<>"
+        ],
+        "answer": ">=",
+        "explanation": "'>=' means greater than or equal to, and is a valid comparison operator."
+      },
+      {
+        "id": 5,
+        "question": "Can if-elif-else statements be nested in Python?",
+        "options": [
+          "Yes",
+          "No",
+          "Only if statements",
+          "Only in functions"
+        ],
+        "answer": "Yes",
+        "explanation": "Python allows nesting conditional statements inside one another."
+      },
+      {
+        "id": 6,
+        "question": "What value is considered True in Python's boolean context?",
+        "options": [
+          "A non-empty string",
+          "An empty list",
+          "The number 0",
+          "None"
+        ],
+        "answer": "A non-empty string",
+        "explanation": "Non-empty strings, non-zero numbers, and non-empty collections are truthy."
+      },
+      {
+        "id": 7,
+        "question": "Which statement is used when no condition matches in an if-elif chain?",
+        "options": [
+          "else",
+          "default",
+          "otherwise",
+          "final"
+        ],
+        "answer": "else",
+        "explanation": "'else' runs when none of the preceding if/elif conditions are True."
+      },
+      {
+        "id": 8,
+        "question": "What does a ternary conditional expression look like in Python?",
+        "options": [
+          "x if condition else y",
+          "if condition then x else y",
+          "condition ? x : y",
+          "x ? condition : y"
+        ],
+        "answer": "x if condition else y",
+        "explanation": "Python's ternary operator syntax is 'value_if_true if condition else value_if_false'."
+      },
+      {
+        "id": 9,
+        "question": "What is the output of: print(5 > 3 and 2 < 1)?",
+        "options": [
+          "False",
+          "True",
+          "Error",
+          "None"
+        ],
+        "answer": "False",
+        "explanation": "Since 2 < 1 is False, the 'and' expression evaluates to False."
+      },
+      {
+        "id": 10,
+        "question": "Which of these correctly checks multiple conditions?",
+        "options": [
+          "if a > 0 and b > 0:",
+          "if a > 0 & b > 0",
+          "if a > 0, b > 0:",
+          "if a > 0 then b > 0:"
+        ],
+        "answer": "if a > 0 and b > 0:",
+        "explanation": "Python uses the 'and' keyword to combine multiple boolean conditions."
+      }
+    ],
+    "loops": [
+      {
+        "id": 1,
+        "question": "Which loop is used to iterate over a sequence in Python?",
+        "options": [
+          "for",
+          "while",
+          "do-while",
+          "repeat"
+        ],
+        "answer": "for",
+        "explanation": "The 'for' loop iterates over items of a sequence like a list or string."
+      },
+      {
+        "id": 2,
+        "question": "Which keyword stops a loop before it completes?",
+        "options": [
+          "break",
+          "stop",
+          "exit",
+          "continue"
+        ],
+        "answer": "break",
+        "explanation": "'break' immediately terminates the nearest enclosing loop."
+      },
+      {
+        "id": 3,
+        "question": "Which keyword skips the current iteration and moves to the next?",
+        "options": [
+          "continue",
+          "break",
+          "pass",
+          "skip"
+        ],
+        "answer": "continue",
+        "explanation": "'continue' skips the rest of the current iteration and proceeds to the next."
+      },
+      {
+        "id": 4,
+        "question": "What does range(5) generate?",
+        "options": [
+          "0,1,2,3,4",
+          "1,2,3,4,5",
+          "0,1,2,3,4,5",
+          "1,2,3,4"
+        ],
+        "answer": "0,1,2,3,4",
+        "explanation": "range(5) generates numbers from 0 up to, but not including, 5."
+      },
+      {
+        "id": 5,
+        "question": "Which loop runs as long as a condition is True?",
+        "options": [
+          "while",
+          "for",
+          "loop",
+          "until"
+        ],
+        "answer": "while",
+        "explanation": "A 'while' loop continues executing as long as its condition remains True."
+      },
+      {
+        "id": 6,
+        "question": "What does the 'pass' statement do inside a loop?",
+        "options": [
+          "Does nothing, acts as a placeholder",
+          "Exits the loop",
+          "Skips an iteration",
+          "Raises an error"
+        ],
+        "answer": "Does nothing, acts as a placeholder",
+        "explanation": "'pass' is a null operation used when a statement is syntactically required."
+      },
+      {
+        "id": 7,
+        "question": "Can a for loop have an else clause in Python?",
+        "options": [
+          "Yes",
+          "No",
+          "Only with while",
+          "Only in functions"
+        ],
+        "answer": "Yes",
+        "explanation": "Python allows an else clause on loops, executed when the loop completes without a break."
+      },
+      {
+        "id": 8,
+        "question": "What will 'for i in range(1, 10, 2):' iterate over?",
+        "options": [
+          "1,3,5,7,9",
+          "1,2,3,4,5",
+          "2,4,6,8",
+          "1,3,5,7"
+        ],
+        "answer": "1,3,5,7,9",
+        "explanation": "The third argument to range() is the step, so it produces odd numbers from 1 to 9."
+      },
+      {
+        "id": 9,
+        "question": "How do you create an infinite loop in Python?",
+        "options": [
+          "while True:",
+          "for True:",
+          "loop True:",
+          "while(1==2):"
+        ],
+        "answer": "while True:",
+        "explanation": "'while True:' creates a loop that runs indefinitely unless broken."
+      },
+      {
+        "id": 10,
+        "question": "Which function is commonly used to iterate with an index in a loop?",
+        "options": [
+          "enumerate()",
+          "index()",
+          "range_index()",
+          "iter()"
+        ],
+        "answer": "enumerate()",
+        "explanation": "enumerate() returns both the index and value while looping over a sequence."
+      }
+    ],
+    "functions": [
+      {
+        "id": 1,
+        "question": "Which keyword defines a function in Python?",
+        "options": [
+          "def",
+          "function",
+          "func",
+          "lambda"
+        ],
+        "answer": "def",
+        "explanation": "Functions are defined using the 'def' keyword followed by the function name."
+      },
+      {
+        "id": 2,
+        "question": "What keyword creates an anonymous function?",
+        "options": [
+          "lambda",
+          "def",
+          "anon",
+          "func"
+        ],
+        "answer": "lambda",
+        "explanation": "'lambda' is used to create small anonymous, inline functions."
+      },
+      {
+        "id": 3,
+        "question": "What does a function return if there's no explicit return statement?",
+        "options": [
+          "None",
+          "0",
+          "Empty string",
+          "Error"
+        ],
+        "answer": "None",
+        "explanation": "If no return statement is provided, a Python function returns None by default."
+      },
+      {
+        "id": 4,
+        "question": "How do you pass a default value to a function parameter?",
+        "options": [
+          "def func(x=10):",
+          "def func(x:10):",
+          "def func(x-10):",
+          "def func(x==10):"
+        ],
+        "answer": "def func(x=10):",
+        "explanation": "Default parameter values are set using '=' in the function definition."
+      },
+      {
+        "id": 5,
+        "question": "What does *args allow a function to accept?",
+        "options": [
+          "Variable number of positional arguments",
+          "Only keyword arguments",
+          "A fixed number of arguments",
+          "No arguments"
+        ],
+        "answer": "Variable number of positional arguments",
+        "explanation": "*args collects extra positional arguments into a tuple."
+      },
+      {
+        "id": 6,
+        "question": "What does **kwargs allow a function to accept?",
+        "options": [
+          "Variable number of keyword arguments",
+          "Variable number of positional arguments",
+          "A single argument",
+          "No arguments"
+        ],
+        "answer": "Variable number of keyword arguments",
+        "explanation": "**kwargs collects extra keyword arguments into a dictionary."
+      },
+      {
+        "id": 7,
+        "question": "What is a docstring used for in a function?",
+        "options": [
+          "To document the function's purpose",
+          "To execute code faster",
+          "To declare variables",
+          "To import modules"
+        ],
+        "answer": "To document the function's purpose",
+        "explanation": "A docstring is a string literal used to describe what a function does."
+      },
+      {
+        "id": 8,
+        "question": "What is recursion?",
+        "options": [
+          "A function calling itself",
+          "A loop inside a function",
+          "A function with no arguments",
+          "A function returning multiple values"
+        ],
+        "answer": "A function calling itself",
+        "explanation": "Recursion occurs when a function calls itself to solve smaller sub-problems."
+      },
+      {
+        "id": 9,
+        "question": "What is the scope of a variable defined inside a function called?",
+        "options": [
+          "Local scope",
+          "Global scope",
+          "Class scope",
+          "Module scope"
+        ],
+        "answer": "Local scope",
+        "explanation": "Variables defined inside a function are local to that function by default."
+      },
+      {
+        "id": 10,
+        "question": "Which keyword allows modifying a global variable inside a function?",
+        "options": [
+          "global",
+          "nonlocal",
+          "public",
+          "extern"
+        ],
+        "answer": "global",
+        "explanation": "The 'global' keyword lets a function modify a variable defined outside its local scope."
+      }
+    ],
+    "lists": [
+      {
+        "id": 1,
+        "question": "Which symbol is used to create a list in Python?",
+        "options": [
+          "[]",
+          "{}",
+          "()",
+          "<>"
+        ],
+        "answer": "[]",
+        "explanation": "Lists are created using square brackets, e.g., [1, 2, 3]."
+      },
+      {
+        "id": 2,
+        "question": "Which method adds an item to the end of a list?",
+        "options": [
+          "append()",
+          "add()",
+          "insert()",
+          "extend()"
+        ],
+        "answer": "append()",
+        "explanation": "The append() method adds a single element to the end of a list."
+      },
+      {
+        "id": 3,
+        "question": "How do you access the first element of a list named 'lst'?",
+        "options": [
+          "lst[0]",
+          "lst[1]",
+          "lst.first()",
+          "lst(0)"
+        ],
+        "answer": "lst[0]",
+        "explanation": "Python lists are zero-indexed, so lst[0] refers to the first element."
+      },
+      {
+        "id": 4,
+        "question": "Which method removes and returns the last element of a list?",
+        "options": [
+          "pop()",
+          "remove()",
+          "delete()",
+          "discard()"
+        ],
+        "answer": "pop()",
+        "explanation": "pop() removes and returns the last item of a list by default."
+      },
+      {
+        "id": 5,
+        "question": "Are Python lists mutable?",
+        "options": [
+          "Yes",
+          "No",
+          "Only if declared as mutable",
+          "Only for numbers"
+        ],
+        "answer": "Yes",
+        "explanation": "Lists can be modified after creation, making them mutable."
+      },
+      {
+        "id": 6,
+        "question": "Which method sorts a list in place?",
+        "options": [
+          "sort()",
+          "sorted()",
+          "order()",
+          "arrange()"
+        ],
+        "answer": "sort()",
+        "explanation": "The sort() method sorts the list in place and returns None."
+      },
+      {
+        "id": 7,
+        "question": "How do you find the number of elements in a list?",
+        "options": [
+          "len(lst)",
+          "lst.length()",
+          "count(lst)",
+          "size(lst)"
+        ],
+        "answer": "len(lst)",
+        "explanation": "The built-in len() function returns the number of items in a list."
+      },
+      {
+        "id": 8,
+        "question": "What does lst[-1] return?",
+        "options": [
+          "The last element",
+          "The first element",
+          "An error",
+          "None"
+        ],
+        "answer": "The last element",
+        "explanation": "Negative indexing accesses elements from the end of the list."
+      },
+      {
+        "id": 9,
+        "question": "Which method combines two lists into one?",
+        "options": [
+          "extend()",
+          "append()",
+          "join()",
+          "merge()"
+        ],
+        "answer": "extend()",
+        "explanation": "extend() adds all elements of an iterable to the end of a list."
+      },
+      {
+        "id": 10,
+        "question": "What is list slicing used for?",
+        "options": [
+          "Extracting a portion of a list",
+          "Deleting a list",
+          "Sorting a list",
+          "Copying a dictionary"
+        ],
+        "answer": "Extracting a portion of a list",
+        "explanation": "Slicing with lst[start:end] extracts a sub-list."
+      }
+    ],
+    "tuples": [
+      {
+        "id": 1,
+        "question": "Which symbol is used to create a tuple?",
+        "options": [
+          "()",
+          "[]",
+          "{}",
+          "<>"
+        ],
+        "answer": "()",
+        "explanation": "Tuples are created using parentheses, e.g., (1, 2, 3)."
+      },
+      {
+        "id": 2,
+        "question": "Are tuples mutable?",
+        "options": [
+          "No",
+          "Yes",
+          "Only with append()",
+          "Only for strings"
+        ],
+        "answer": "No",
+        "explanation": "Tuples are immutable; their elements cannot be changed after creation."
+      },
+      {
+        "id": 3,
+        "question": "How do you create a tuple with a single element?",
+        "options": [
+          "(5,)",
+          "(5)",
+          "[5]",
+          "{5}"
+        ],
+        "answer": "(5,)",
+        "explanation": "A trailing comma is required to create a single-element tuple."
+      },
+      {
+        "id": 4,
+        "question": "Which method counts occurrences of a value in a tuple?",
+        "options": [
+          "count()",
+          "occurrences()",
+          "find()",
+          "index()"
+        ],
+        "answer": "count()",
+        "explanation": "The count() method returns the number of times a value appears in a tuple."
+      },
+      {
+        "id": 5,
+        "question": "What is tuple unpacking?",
+        "options": [
+          "Assigning tuple elements to multiple variables",
+          "Converting a tuple to a list",
+          "Deleting a tuple",
+          "Merging two tuples"
+        ],
+        "answer": "Assigning tuple elements to multiple variables",
+        "explanation": "Tuple unpacking assigns each element to a separate variable, e.g., a, b = (1, 2)."
+      },
+      {
+        "id": 6,
+        "question": "Which of the following can be used as dictionary keys?",
+        "options": [
+          "Tuples",
+          "Lists",
+          "Sets",
+          "Dictionaries"
+        ],
+        "answer": "Tuples",
+        "explanation": "Tuples are hashable and immutable, so they can be used as dictionary keys."
+      },
+      {
+        "id": 7,
+        "question": "How do you find the index of an element in a tuple?",
+        "options": [
+          "index()",
+          "find()",
+          "search()",
+          "locate()"
+        ],
+        "answer": "index()",
+        "explanation": "The index() method returns the first index at which a value is found."
+      },
+      {
+        "id": 8,
+        "question": "What happens when you try to modify a tuple element?",
+        "options": [
+          "TypeError is raised",
+          "The element changes",
+          "It is silently ignored",
+          "It converts to a list"
+        ],
+        "answer": "TypeError is raised",
+        "explanation": "Since tuples are immutable, attempting to modify them raises a TypeError."
+      },
+      {
+        "id": 9,
+        "question": "How do you convert a list to a tuple?",
+        "options": [
+          "tuple(list)",
+          "list.totuple()",
+          "tuple.from(list)",
+          "convert(list)"
+        ],
+        "answer": "tuple(list)",
+        "explanation": "The tuple() constructor converts an iterable like a list into a tuple."
+      },
+      {
+        "id": 10,
+        "question": "Which of these is a valid empty tuple?",
+        "options": [
+          "()",
+          "[]",
+          "{}",
+          "(,)"
+        ],
+        "answer": "()",
+        "explanation": "An empty pair of parentheses creates an empty tuple."
+      }
+    ],
+    "sets": [
+      {
+        "id": 1,
+        "question": "Which symbol is used to create a set?",
+        "options": [
+          "{}",
+          "[]",
+          "()",
+          "<>"
+        ],
+        "answer": "{}",
+        "explanation": "Sets are created using curly braces, e.g., {1, 2, 3}."
+      },
+      {
+        "id": 2,
+        "question": "Do sets allow duplicate elements?",
+        "options": [
+          "No",
+          "Yes",
+          "Only for strings",
+          "Only for numbers"
+        ],
+        "answer": "No",
+        "explanation": "Sets automatically remove duplicate elements, keeping only unique values."
+      },
+      {
+        "id": 3,
+        "question": "Which method adds an element to a set?",
+        "options": [
+          "add()",
+          "append()",
+          "insert()",
+          "push()"
+        ],
+        "answer": "add()",
+        "explanation": "The add() method inserts a single element into a set."
+      },
+      {
+        "id": 4,
+        "question": "Which operation returns elements common to two sets?",
+        "options": [
+          "intersection()",
+          "union()",
+          "difference()",
+          "symmetric_difference()"
+        ],
+        "answer": "intersection()",
+        "explanation": "intersection() returns elements present in both sets."
+      },
+      {
+        "id": 5,
+        "question": "Which operation combines two sets, removing duplicates?",
+        "options": [
+          "union()",
+          "intersection()",
+          "difference()",
+          "update()"
+        ],
+        "answer": "union()",
+        "explanation": "union() returns a new set with all elements from both sets, without duplicates."
+      },
+      {
+        "id": 6,
+        "question": "How do you create an empty set in Python?",
+        "options": [
+          "set()",
+          "{}",
+          "[]",
+          "()"
+        ],
+        "answer": "set()",
+        "explanation": "Using {} creates an empty dictionary, so set() must be used for an empty set."
+      },
+      {
+        "id": 7,
+        "question": "Are sets ordered in Python?",
+        "options": [
+          "No",
+          "Yes",
+          "Only in Python 2",
+          "Only for numbers"
+        ],
+        "answer": "No",
+        "explanation": "Sets are unordered collections, so they do not maintain insertion order."
+      },
+      {
+        "id": 8,
+        "question": "Which method removes an element from a set without raising an error if absent?",
+        "options": [
+          "discard()",
+          "remove()",
+          "pop()",
+          "delete()"
+        ],
+        "answer": "discard()",
+        "explanation": "discard() removes an element if present, but does nothing if it's absent, unlike remove()."
+      },
+      {
+        "id": 9,
+        "question": "What does set.difference() return?",
+        "options": [
+          "Elements in the first set but not the second",
+          "Elements common to both sets",
+          "All elements from both sets",
+          "Elements in the second set only"
+        ],
+        "answer": "Elements in the first set but not the second",
+        "explanation": "difference() returns elements present in the calling set but absent in the other."
+      },
+      {
+        "id": 10,
+        "question": "Can sets contain mutable elements like lists?",
+        "options": [
+          "No",
+          "Yes",
+          "Only tuples",
+          "Only strings"
+        ],
+        "answer": "No",
+        "explanation": "Sets require hashable elements, so mutable types like lists cannot be added."
+      }
+    ],
+    "dictionaries": [
+      {
+        "id": 1,
+        "question": "Which symbol is used to create a dictionary?",
+        "options": [
+          "{}",
+          "[]",
+          "()",
+          "<>"
+        ],
+        "answer": "{}",
+        "explanation": "Dictionaries are created using curly braces with key-value pairs, e.g., {'a': 1}."
+      },
+      {
+        "id": 2,
+        "question": "How do you access a value in a dictionary using its key?",
+        "options": [
+          "dict['key']",
+          "dict.key",
+          "dict(key)",
+          "dict->key"
+        ],
+        "answer": "dict['key']",
+        "explanation": "Values are accessed using square bracket notation with the key."
+      },
+      {
+        "id": 3,
+        "question": "Which method returns all keys of a dictionary?",
+        "options": [
+          "keys()",
+          "values()",
+          "items()",
+          "get()"
+        ],
+        "answer": "keys()",
+        "explanation": "The keys() method returns a view of all the keys in the dictionary."
+      },
+      {
+        "id": 4,
+        "question": "Which method safely retrieves a value without raising an error if the key is missing?",
+        "options": [
+          "get()",
+          "keys()",
+          "fetch()",
+          "find()"
+        ],
+        "answer": "get()",
+        "explanation": "get() returns None (or a default) instead of raising KeyError when the key is absent."
+      },
+      {
+        "id": 5,
+        "question": "Which method adds or updates a key-value pair in a dictionary?",
+        "options": [
+          "dict[key] = value",
+          "dict.append(key, value)",
+          "dict.add(key, value)",
+          "dict.insert(key, value)"
+        ],
+        "answer": "dict[key] = value",
+        "explanation": "Assigning a value to a key using bracket notation adds or updates the entry."
+      },
+      {
+        "id": 6,
+        "question": "Which method removes a key from a dictionary and returns its value?",
+        "options": [
+          "pop()",
+          "remove()",
+          "delete()",
+          "discard()"
+        ],
+        "answer": "pop()",
+        "explanation": "pop() removes the specified key and returns its corresponding value."
+      },
+      {
+        "id": 7,
+        "question": "Are dictionary keys required to be unique?",
+        "options": [
+          "Yes",
+          "No",
+          "Only for strings",
+          "Only for numbers"
+        ],
+        "answer": "Yes",
+        "explanation": "Each key in a dictionary must be unique; duplicate keys overwrite previous values."
+      },
+      {
+        "id": 8,
+        "question": "Which method returns key-value pairs as tuples?",
+        "options": [
+          "items()",
+          "keys()",
+          "values()",
+          "pairs()"
+        ],
+        "answer": "items()",
+        "explanation": "items() returns a view object of (key, value) tuple pairs."
+      },
+      {
+        "id": 9,
+        "question": "Can dictionary keys be lists?",
+        "options": [
+          "No",
+          "Yes",
+          "Only nested lists",
+          "Only for numbers"
+        ],
+        "answer": "No",
+        "explanation": "Dictionary keys must be hashable, and lists are mutable and unhashable."
+      },
+      {
+        "id": 10,
+        "question": "How do you check if a key exists in a dictionary?",
+        "options": [
+          "'key' in dict",
+          "dict.has(key)",
+          "dict.contains(key)",
+          "dict.exists(key)"
+        ],
+        "answer": "'key' in dict",
+        "explanation": "The 'in' keyword checks for the presence of a key in a dictionary."
+      }
+    ],
+    "oop": [
+      {
+        "id": 1,
+        "question": "Which keyword is used to define a class in Python?",
+        "options": [
+          "class",
+          "def",
+          "object",
+          "struct"
+        ],
+        "answer": "class",
+        "explanation": "The 'class' keyword is used to define a new class in Python."
+      },
+      {
+        "id": 2,
+        "question": "What is the purpose of the __init__ method?",
+        "options": [
+          "To initialize object attributes",
+          "To delete an object",
+          "To print an object",
+          "To copy an object"
+        ],
+        "answer": "To initialize object attributes",
+        "explanation": "__init__ is a constructor called automatically when a new object is created."
+      },
+      {
+        "id": 3,
+        "question": "What does 'self' refer to in a class method?",
+        "options": [
+          "The current instance of the class",
+          "The class itself",
+          "A global variable",
+          "The parent class"
+        ],
+        "answer": "The current instance of the class",
+        "explanation": "'self' represents the instance calling the method, allowing access to its attributes."
+      },
+      {
+        "id": 4,
+        "question": "Which OOP concept allows a child class to use parent class methods?",
+        "options": [
+          "Inheritance",
+          "Encapsulation",
+          "Polymorphism",
+          "Abstraction"
+        ],
+        "answer": "Inheritance",
+        "explanation": "Inheritance allows a class to acquire properties and methods from a parent class."
+      },
+      {
+        "id": 5,
+        "question": "Which OOP concept hides internal implementation details?",
+        "options": [
+          "Encapsulation",
+          "Inheritance",
+          "Polymorphism",
+          "Abstraction"
+        ],
+        "answer": "Encapsulation",
+        "explanation": "Encapsulation bundles data and methods while restricting direct access to some components."
+      },
+      {
+        "id": 6,
+        "question": "What does polymorphism allow in OOP?",
+        "options": [
+          "The same method name to behave differently",
+          "Multiple classes to share the same name",
+          "A class to have no methods",
+          "Objects to be immutable"
+        ],
+        "answer": "The same method name to behave differently",
+        "explanation": "Polymorphism lets different classes implement methods with the same name differently."
+      },
+      {
+        "id": 7,
+        "question": "Which decorator is used to define a property in a Python class?",
+        "options": [
+          "@property",
+          "@staticmethod",
+          "@classmethod",
+          "@abstractmethod"
+        ],
+        "answer": "@property",
+        "explanation": "@property allows a method to be accessed like an attribute."
+      },
+      {
+        "id": 8,
+        "question": "What is used to prevent instantiation of a class directly, enforcing abstraction?",
+        "options": [
+          "Abstract Base Class (ABC)",
+          "Static method",
+          "Class method",
+          "Private method"
+        ],
+        "answer": "Abstract Base Class (ABC)",
+        "explanation": "Abstract classes, defined using the abc module, cannot be instantiated directly."
+      },
+      {
+        "id": 9,
+        "question": "How do you call a parent class's method from a child class?",
+        "options": [
+          "super()",
+          "parent()",
+          "base()",
+          "self.parent()"
+        ],
+        "answer": "super()",
+        "explanation": "super() provides access to methods of a parent class from within a child class."
+      },
+      {
+        "id": 10,
+        "question": "What naming convention indicates a 'private' attribute in Python?",
+        "options": [
+          "Prefixing with double underscore (__)",
+          "Prefixing with 'private'",
+          "Using all uppercase letters",
+          "Suffixing with underscore"
+        ],
+        "answer": "Prefixing with double underscore (__)",
+        "explanation": "A double underscore prefix triggers name mangling, signaling a private attribute."
+      }
+    ],
+    "exception_handling": [
+      {
+        "id": 1,
+        "question": "Which keyword is used to catch exceptions in Python?",
+        "options": [
+          "except",
+          "catch",
+          "handle",
+          "error"
+        ],
+        "answer": "except",
+        "explanation": "The 'except' block catches and handles exceptions raised in the 'try' block."
+      },
+      {
+        "id": 2,
+        "question": "Which block always executes regardless of an exception?",
+        "options": [
+          "finally",
+          "except",
+          "else",
+          "try"
+        ],
+        "answer": "finally",
+        "explanation": "The 'finally' block runs no matter whether an exception occurred or not."
+      },
+      {
+        "id": 3,
+        "question": "Which keyword is used to manually raise an exception?",
+        "options": [
+          "raise",
+          "throw",
+          "error",
+          "except"
+        ],
+        "answer": "raise",
+        "explanation": "The 'raise' keyword is used to trigger an exception manually."
+      },
+      {
+        "id": 4,
+        "question": "What is the base class for all exceptions in Python?",
+        "options": [
+          "Exception",
+          "BaseError",
+          "Error",
+          "Throwable"
+        ],
+        "answer": "Exception",
+        "explanation": "'Exception' is the base class from which most built-in exceptions derive."
+      },
+      {
+        "id": 5,
+        "question": "Which exception is raised when dividing by zero?",
+        "options": [
+          "ZeroDivisionError",
+          "ValueError",
+          "TypeError",
+          "ArithmeticError"
+        ],
+        "answer": "ZeroDivisionError",
+        "explanation": "Attempting to divide a number by zero raises a ZeroDivisionError."
+      },
+      {
+        "id": 6,
+        "question": "Which block executes only if no exception occurs in the try block?",
+        "options": [
+          "else",
+          "finally",
+          "except",
+          "catch"
+        ],
+        "answer": "else",
+        "explanation": "The 'else' block runs only when the try block completes without raising an exception."
+      },
+      {
+        "id": 7,
+        "question": "Which exception is raised when accessing an invalid list index?",
+        "options": [
+          "IndexError",
+          "KeyError",
+          "ValueError",
+          "TypeError"
+        ],
+        "answer": "IndexError",
+        "explanation": "IndexError occurs when trying to access an index outside the valid range of a sequence."
+      },
+      {
+        "id": 8,
+        "question": "Which exception occurs when a dictionary key is not found?",
+        "options": [
+          "KeyError",
+          "IndexError",
+          "ValueError",
+          "NameError"
+        ],
+        "answer": "KeyError",
+        "explanation": "Attempting to access a non-existent dictionary key raises a KeyError."
+      },
+      {
+        "id": 9,
+        "question": "Can you catch multiple exceptions in a single except block?",
+        "options": [
+          "Yes, using a tuple",
+          "No, only one at a time",
+          "Only with nested try blocks",
+          "Only using else"
+        ],
+        "answer": "Yes, using a tuple",
+        "explanation": "Multiple exception types can be caught together using except (TypeA, TypeB):"
+      },
+      {
+        "id": 10,
+        "question": "What is a custom exception in Python?",
+        "options": [
+          "A user-defined class inheriting from Exception",
+          "A built-in error",
+          "A syntax error",
+          "A runtime warning"
+        ],
+        "answer": "A user-defined class inheriting from Exception",
+        "explanation": "Custom exceptions are created by subclassing the Exception class."
+      }
+    ],
+    "file_handling": [
+      {
+        "id": 1,
+        "question": "Which function is used to open a file in Python?",
+        "options": [
+          "open()",
+          "file()",
+          "read()",
+          "load()"
+        ],
+        "answer": "open()",
+        "explanation": "The built-in open() function is used to open files for reading, writing, or appending."
+      },
+      {
+        "id": 2,
+        "question": "Which mode opens a file for reading only?",
+        "options": [
+          "'r'",
+          "'w'",
+          "'a'",
+          "'x'"
+        ],
+        "answer": "'r'",
+        "explanation": "'r' is the default mode used to open a file for reading."
+      },
+      {
+        "id": 3,
+        "question": "Which mode opens a file for writing, overwriting existing content?",
+        "options": [
+          "'w'",
+          "'r'",
+          "'a'",
+          "'x'"
+        ],
+        "answer": "'w'",
+        "explanation": "'w' mode opens a file for writing and truncates any existing content."
+      },
+      {
+        "id": 4,
+        "question": "Which mode appends data to the end of an existing file?",
+        "options": [
+          "'a'",
+          "'w'",
+          "'r'",
+          "'x'"
+        ],
+        "answer": "'a'",
+        "explanation": "'a' mode opens a file for appending without deleting existing content."
+      },
+      {
+        "id": 5,
+        "question": "What is the recommended way to ensure a file is closed automatically?",
+        "options": [
+          "Using a 'with' statement",
+          "Calling file.destroy()",
+          "Using a 'try' block only",
+          "Setting file to None"
+        ],
+        "answer": "Using a 'with' statement",
+        "explanation": "The 'with' statement automatically closes the file once the block finishes executing."
+      },
+      {
+        "id": 6,
+        "question": "Which method reads the entire content of a file as a string?",
+        "options": [
+          "read()",
+          "readline()",
+          "readlines()",
+          "load()"
+        ],
+        "answer": "read()",
+        "explanation": "read() reads the whole file content and returns it as a single string."
+      },
+      {
+        "id": 7,
+        "question": "Which method reads a file line by line into a list?",
+        "options": [
+          "readlines()",
+          "read()",
+          "readline()",
+          "lines()"
+        ],
+        "answer": "readlines()",
+        "explanation": "readlines() returns a list where each element is a line from the file."
+      },
+      {
+        "id": 8,
+        "question": "Which method writes a string to a file?",
+        "options": [
+          "write()",
+          "print()",
+          "save()",
+          "insert()"
+        ],
+        "answer": "write()",
+        "explanation": "The write() method writes a specified string to the file."
+      },
+      {
+        "id": 9,
+        "question": "Which exception is raised when a file does not exist during opening?",
+        "options": [
+          "FileNotFoundError",
+          "IOError",
+          "ValueError",
+          "OSError"
+        ],
+        "answer": "FileNotFoundError",
+        "explanation": "Attempting to open a non-existent file for reading raises FileNotFoundError."
+      },
+      {
+        "id": 10,
+        "question": "Which method explicitly closes an open file?",
+        "options": [
+          "close()",
+          "end()",
+          "exit()",
+          "terminate()"
+        ],
+        "answer": "close()",
+        "explanation": "The close() method releases the resources associated with the open file."
+      }
+    ],
+    "numpy": [
+      {
+        "id": 1,
+        "question": "What is NumPy primarily used for?",
+        "options": [
+          "Numerical and array computations",
+          "Web development",
+          "File compression",
+          "GUI development"
+        ],
+        "answer": "Numerical and array computations",
+        "explanation": "NumPy is a library for fast numerical computing using multidimensional arrays."
+      },
+      {
+        "id": 2,
+        "question": "Which function creates a NumPy array?",
+        "options": [
+          "numpy.array()",
+          "numpy.list()",
+          "numpy.create()",
+          "numpy.vector()"
+        ],
+        "answer": "numpy.array()",
+        "explanation": "numpy.array() converts a Python list or sequence into a NumPy array."
+      },
+      {
+        "id": 3,
+        "question": "What is the core data structure in NumPy?",
+        "options": [
+          "ndarray",
+          "list",
+          "dataframe",
+          "series"
+        ],
+        "answer": "ndarray",
+        "explanation": "NumPy's core structure is the ndarray, an N-dimensional array object."
+      },
+      {
+        "id": 4,
+        "question": "Which attribute gives the shape of a NumPy array?",
+        "options": [
+          ".shape",
+          ".size",
+          ".dim",
+          ".length"
+        ],
+        "answer": ".shape",
+        "explanation": "The .shape attribute returns a tuple representing array dimensions."
+      },
+      {
+        "id": 5,
+        "question": "Which function creates an array of zeros?",
+        "options": [
+          "numpy.zeros()",
+          "numpy.empty()",
+          "numpy.ones()",
+          "numpy.null()"
+        ],
+        "answer": "numpy.zeros()",
+        "explanation": "numpy.zeros() creates a new array filled with zeros of the given shape."
+      },
+      {
+        "id": 6,
+        "question": "Which function generates evenly spaced numbers over a range?",
+        "options": [
+          "numpy.linspace()",
+          "numpy.arange()",
+          "numpy.range()",
+          "numpy.space()"
+        ],
+        "answer": "numpy.linspace()",
+        "explanation": "linspace() returns evenly spaced numbers over a specified interval."
+      },
+      {
+        "id": 7,
+        "question": "How do you find the mean of a NumPy array 'arr'?",
+        "options": [
+          "arr.mean()",
+          "arr.average()",
+          "arr.avg()",
+          "mean(arr)"
+        ],
+        "answer": "arr.mean()",
+        "explanation": "The .mean() method computes the arithmetic mean of array elements."
+      },
+      {
+        "id": 8,
+        "question": "What does array broadcasting allow in NumPy?",
+        "options": [
+          "Operations on arrays of different shapes",
+          "Only operations on same-shape arrays",
+          "Converting arrays to lists",
+          "Sorting arrays automatically"
+        ],
+        "answer": "Operations on arrays of different shapes",
+        "explanation": "Broadcasting lets NumPy perform arithmetic between arrays of compatible but different shapes."
+      },
+      {
+        "id": 9,
+        "question": "Which function is used to reshape a NumPy array?",
+        "options": [
+          "reshape()",
+          "resize_array()",
+          "changeshape()",
+          "reformat()"
+        ],
+        "answer": "reshape()",
+        "explanation": "reshape() returns an array with the same data but a new shape."
+      },
+      {
+        "id": 10,
+        "question": "Which module provides linear algebra functions in NumPy?",
+        "options": [
+          "numpy.linalg",
+          "numpy.algebra",
+          "numpy.matrix",
+          "numpy.math"
+        ],
+        "answer": "numpy.linalg",
+        "explanation": "numpy.linalg contains functions for linear algebra operations like determinants and inverses."
+      }
+    ]
+  },
+  "java": {
+    "basics": [
+      {
+        "id": 1,
+        "question": "Which company originally developed Java?",
+        "options": [
+          "Sun Microsystems",
+          "Microsoft",
+          "Apple",
+          "IBM"
+        ],
+        "answer": "Sun Microsystems",
+        "explanation": "Java was developed by Sun Microsystems and released in 1995."
+      },
+      {
+        "id": 2,
+        "question": "Which of these is the entry point of a Java program?",
+        "options": [
+          "main() method",
+          "start() method",
+          "init() method",
+          "run() method"
+        ],
+        "answer": "main() method",
+        "explanation": "Java program execution begins from the main() method."
+      },
+      {
+        "id": 3,
+        "question": "What is the correct file extension for Java source files?",
+        "options": [
+          ".java",
+          ".class",
+          ".jav",
+          ".jvm"
+        ],
+        "answer": ".java",
+        "explanation": "Java source code files use the .java extension."
+      },
+      {
+        "id": 4,
+        "question": "Which keyword is used to declare a constant in Java?",
+        "options": [
+          "final",
+          "const",
+          "static",
+          "constant"
+        ],
+        "answer": "final",
+        "explanation": "The 'final' keyword is used to declare variables whose value cannot change."
+      },
+      {
+        "id": 5,
+        "question": "Is Java platform-independent?",
+        "options": [
+          "Yes",
+          "No",
+          "Only on Windows",
+          "Only on Linux"
+        ],
+        "answer": "Yes",
+        "explanation": "Java code compiles to bytecode which can run on any platform with a JVM."
+      },
+      {
+        "id": 6,
+        "question": "What does JVM stand for?",
+        "options": [
+          "Java Virtual Machine",
+          "Java Verified Method",
+          "Java Variable Model",
+          "Java Visual Machine"
+        ],
+        "answer": "Java Virtual Machine",
+        "explanation": "The JVM executes Java bytecode, enabling platform independence."
+      },
+      {
+        "id": 7,
+        "question": "Which symbol is used to end a statement in Java?",
+        "options": [
+          ";",
+          ":",
+          ".",
+          ","
+        ],
+        "answer": ";",
+        "explanation": "Every statement in Java must end with a semicolon."
+      },
+      {
+        "id": 8,
+        "question": "What is the default value of a boolean variable in Java?",
+        "options": [
+          "false",
+          "true",
+          "0",
+          "null"
+        ],
+        "answer": "false",
+        "explanation": "Uninitialized boolean instance variables default to false in Java."
+      },
+      {
+        "id": 9,
+        "question": "Which of these is a primitive data type in Java?",
+        "options": [
+          "int",
+          "String",
+          "Array",
+          "Object"
+        ],
+        "answer": "int",
+        "explanation": "'int' is a primitive data type, while String and Array are reference types."
+      },
+      {
+        "id": 10,
+        "question": "How do you print output to the console in Java?",
+        "options": [
+          "System.out.println()",
+          "print()",
+          "console.log()",
+          "echo()"
+        ],
+        "answer": "System.out.println()",
+        "explanation": "System.out.println() is used to print a line of output to the console."
+      }
+    ],
+    "oop": [
+      {
+        "id": 1,
+        "question": "Which keyword is used to inherit a class in Java?",
+        "options": [
+          "extends",
+          "implements",
+          "inherits",
+          "super"
+        ],
+        "answer": "extends",
+        "explanation": "A class uses the 'extends' keyword to inherit from another class."
+      },
+      {
+        "id": 2,
+        "question": "Which keyword is used to implement an interface in Java?",
+        "options": [
+          "implements",
+          "extends",
+          "interface",
+          "inherits"
+        ],
+        "answer": "implements",
+        "explanation": "A class uses 'implements' to adopt the methods defined by an interface."
+      },
+      {
+        "id": 3,
+        "question": "What is method overloading?",
+        "options": [
+          "Multiple methods with the same name but different parameters",
+          "Redefining a parent method in a child class",
+          "Hiding a variable",
+          "Creating static methods"
+        ],
+        "answer": "Multiple methods with the same name but different parameters",
+        "explanation": "Overloading allows methods with the same name to differ in parameter type or count."
+      },
+      {
+        "id": 4,
+        "question": "What is method overriding?",
+        "options": [
+          "Redefining a parent class method in a subclass",
+          "Creating multiple constructors",
+          "Declaring a method as final",
+          "Using static methods only"
+        ],
+        "answer": "Redefining a parent class method in a subclass",
+        "explanation": "Overriding lets a subclass provide a specific implementation of a method already defined in its parent."
+      },
+      {
+        "id": 5,
+        "question": "Which keyword refers to the current class instance in Java?",
+        "options": [
+          "this",
+          "self",
+          "current",
+          "instance"
+        ],
+        "answer": "this",
+        "explanation": "'this' refers to the current object instance within a class."
+      },
+      {
+        "id": 6,
+        "question": "Which OOP principle restricts direct access to class members?",
+        "options": [
+          "Encapsulation",
+          "Inheritance",
+          "Polymorphism",
+          "Abstraction"
+        ],
+        "answer": "Encapsulation",
+        "explanation": "Encapsulation uses access modifiers to protect an object's internal state."
+      },
+      {
+        "id": 7,
+        "question": "Can a Java class extend multiple classes?",
+        "options": [
+          "No",
+          "Yes",
+          "Only with interfaces",
+          "Only abstract classes"
+        ],
+        "answer": "No",
+        "explanation": "Java does not support multiple inheritance of classes, only single inheritance."
+      },
+      {
+        "id": 8,
+        "question": "What is an abstract class?",
+        "options": [
+          "A class that cannot be instantiated directly",
+          "A class with only static methods",
+          "A final class",
+          "A class with no methods"
+        ],
+        "answer": "A class that cannot be instantiated directly",
+        "explanation": "Abstract classes can contain abstract methods and must be subclassed to be used."
+      },
+      {
+        "id": 9,
+        "question": "Which keyword calls a parent class constructor in Java?",
+        "options": [
+          "super",
+          "this",
+          "base",
+          "parent"
+        ],
+        "answer": "super",
+        "explanation": "'super()' invokes the constructor of the immediate parent class."
+      },
+      {
+        "id": 10,
+        "question": "What is polymorphism in Java?",
+        "options": [
+          "The ability of an object to take many forms",
+          "Hiding data in a class",
+          "Creating multiple objects",
+          "Declaring variables as final"
+        ],
+        "answer": "The ability of an object to take many forms",
+        "explanation": "Polymorphism allows one interface to be used for different underlying data types or classes."
+      }
+    ],
+    "arrays": [
+      {
+        "id": 1,
+        "question": "How do you declare an array of integers in Java?",
+        "options": [
+          "int[] arr;",
+          "array int arr;",
+          "int arr[5];",
+          "Array<int> arr;"
+        ],
+        "answer": "int[] arr;",
+        "explanation": "Arrays in Java are declared using square brackets after the type."
+      },
+      {
+        "id": 2,
+        "question": "How do you find the length of an array in Java?",
+        "options": [
+          "arr.length",
+          "arr.length()",
+          "arr.size()",
+          "len(arr)"
+        ],
+        "answer": "arr.length",
+        "explanation": "The 'length' property (not a method) gives the number of elements in a Java array."
+      },
+      {
+        "id": 3,
+        "question": "What is the index of the first element in a Java array?",
+        "options": [
+          "0",
+          "1",
+          "-1",
+          "Depends on declaration"
+        ],
+        "answer": "0",
+        "explanation": "Java arrays are zero-indexed like most C-based languages."
+      },
+      {
+        "id": 4,
+        "question": "Which class provides utility methods for arrays like sorting?",
+        "options": [
+          "Arrays",
+          "Collections",
+          "ArrayList",
+          "ArrayUtils"
+        ],
+        "answer": "Arrays",
+        "explanation": "The java.util.Arrays class provides methods such as sort(), fill(), and equals()."
+      },
+      {
+        "id": 5,
+        "question": "Can Java arrays store elements of different data types?",
+        "options": [
+          "No",
+          "Yes",
+          "Only in multidimensional arrays",
+          "Only with Object[]"
+        ],
+        "answer": "No",
+        "explanation": "A standard Java array can only store elements of a single declared data type."
+      },
+      {
+        "id": 6,
+        "question": "How do you create a 2D array in Java?",
+        "options": [
+          "int[][] arr;",
+          "int[2] arr;",
+          "int arr[,];",
+          "Array2D<int> arr;"
+        ],
+        "answer": "int[][] arr;",
+        "explanation": "A 2D array is declared with two sets of square brackets."
+      },
+      {
+        "id": 7,
+        "question": "What happens when accessing an array index out of bounds?",
+        "options": [
+          "ArrayIndexOutOfBoundsException is thrown",
+          "It returns null",
+          "It returns 0",
+          "The program stops silently"
+        ],
+        "answer": "ArrayIndexOutOfBoundsException is thrown",
+        "explanation": "Accessing an invalid index throws this runtime exception in Java."
+      },
+      {
+        "id": 8,
+        "question": "Which method copies elements from one array to another?",
+        "options": [
+          "System.arraycopy()",
+          "Arrays.copy()",
+          "arr.clone().copy()",
+          "Array.duplicate()"
+        ],
+        "answer": "System.arraycopy()",
+        "explanation": "System.arraycopy() efficiently copies a range of elements between arrays."
+      },
+      {
+        "id": 9,
+        "question": "What is the default value of an int array element in Java?",
+        "options": [
+          "0",
+          "null",
+          "-1",
+          "undefined"
+        ],
+        "answer": "0",
+        "explanation": "Numeric array elements are automatically initialized to 0 in Java."
+      },
+      {
+        "id": 10,
+        "question": "Which method sorts an array in ascending order?",
+        "options": [
+          "Arrays.sort(arr)",
+          "arr.sort()",
+          "Collections.sort(arr)",
+          "sort(arr)"
+        ],
+        "answer": "Arrays.sort(arr)",
+        "explanation": "Arrays.sort() sorts the elements of the given array in ascending order."
+      }
+    ],
+    "strings": [
+      {
+        "id": 1,
+        "question": "Are Strings mutable or immutable in Java?",
+        "options": [
+          "Immutable",
+          "Mutable",
+          "Depends on the JVM",
+          "Mutable only in loops"
+        ],
+        "answer": "Immutable",
+        "explanation": "Once created, a Java String object's value cannot be changed."
+      },
+      {
+        "id": 2,
+        "question": "Which method returns the length of a string?",
+        "options": [
+          "length()",
+          "size()",
+          "count()",
+          "len()"
+        ],
+        "answer": "length()",
+        "explanation": "The length() method returns the number of characters in a String."
+      },
+      {
+        "id": 3,
+        "question": "Which class should be used for frequent string modifications?",
+        "options": [
+          "StringBuilder",
+          "String",
+          "StringBuffer",
+          "CharArray"
+        ],
+        "answer": "StringBuilder",
+        "explanation": "StringBuilder is mutable and efficient for frequent string modifications."
+      },
+      {
+        "id": 4,
+        "question": "Which method compares two strings for equality of content?",
+        "options": [
+          "equals()",
+          "==",
+          "compare()",
+          "match()"
+        ],
+        "answer": "equals()",
+        "explanation": "equals() compares the actual character content, while '==' compares references."
+      },
+      {
+        "id": 5,
+        "question": "Which method converts a string to uppercase?",
+        "options": [
+          "toUpperCase()",
+          "upper()",
+          "capitalize()",
+          "toUpper()"
+        ],
+        "answer": "toUpperCase()",
+        "explanation": "toUpperCase() returns a new string with all characters converted to uppercase."
+      },
+      {
+        "id": 6,
+        "question": "How do you concatenate two strings in Java?",
+        "options": [
+          "Using the '+' operator",
+          "Using the '&' operator",
+          "Using the '.' operator",
+          "Using the ',' operator"
+        ],
+        "answer": "Using the '+' operator",
+        "explanation": "The '+' operator concatenates strings, or you can use the concat() method."
+      },
+      {
+        "id": 7,
+        "question": "Which method extracts a portion of a string?",
+        "options": [
+          "substring()",
+          "slice()",
+          "extract()",
+          "part()"
+        ],
+        "answer": "substring()",
+        "explanation": "substring() returns a new string that is a part of the original string."
+      },
+      {
+        "id": 8,
+        "question": "Which method splits a string based on a delimiter?",
+        "options": [
+          "split()",
+          "divide()",
+          "separate()",
+          "tokenize()"
+        ],
+        "answer": "split()",
+        "explanation": "split() divides a string into an array of substrings based on a given regex or delimiter."
+      },
+      {
+        "id": 9,
+        "question": "Which method checks if a string contains a given substring?",
+        "options": [
+          "contains()",
+          "includes()",
+          "has()",
+          "indexOf() only"
+        ],
+        "answer": "contains()",
+        "explanation": "contains() returns true if the specified sequence appears within the string."
+      },
+      {
+        "id": 10,
+        "question": "Where are String literals stored in Java?",
+        "options": [
+          "String pool",
+          "Heap only",
+          "Stack",
+          "Metaspace only"
+        ],
+        "answer": "String pool",
+        "explanation": "Java maintains a special memory area called the String pool for literal strings to save memory."
+      }
+    ],
+    "exception_handling": [
+      {
+        "id": 1,
+        "question": "Which block is used to catch exceptions in Java?",
+        "options": [
+          "catch",
+          "except",
+          "handle",
+          "error"
+        ],
+        "answer": "catch",
+        "explanation": "The 'catch' block handles exceptions thrown within the corresponding 'try' block."
+      },
+      {
+        "id": 2,
+        "question": "Which keyword is used to manually throw an exception in Java?",
+        "options": [
+          "throw",
+          "throws",
+          "raise",
+          "except"
+        ],
+        "answer": "throw",
+        "explanation": "'throw' is used to explicitly raise an exception in Java code."
+      },
+      {
+        "id": 3,
+        "question": "Which keyword declares that a method might throw an exception?",
+        "options": [
+          "throws",
+          "throw",
+          "catch",
+          "raise"
+        ],
+        "answer": "throws",
+        "explanation": "'throws' is used in a method signature to indicate possible exceptions."
+      },
+      {
+        "id": 4,
+        "question": "Which block always executes whether or not an exception occurs?",
+        "options": [
+          "finally",
+          "catch",
+          "else",
+          "try"
+        ],
+        "answer": "finally",
+        "explanation": "The 'finally' block executes regardless of whether an exception was thrown."
+      },
+      {
+        "id": 5,
+        "question": "What is the parent class of all exceptions in Java?",
+        "options": [
+          "Throwable",
+          "Exception",
+          "Error",
+          "RuntimeException"
+        ],
+        "answer": "Throwable",
+        "explanation": "Throwable is the superclass of both Exception and Error in Java."
+      },
+      {
+        "id": 6,
+        "question": "Which exception is thrown when dividing an integer by zero in Java?",
+        "options": [
+          "ArithmeticException",
+          "NumberFormatException",
+          "NullPointerException",
+          "ArrayIndexOutOfBoundsException"
+        ],
+        "answer": "ArithmeticException",
+        "explanation": "Integer division by zero throws an ArithmeticException in Java."
+      },
+      {
+        "id": 7,
+        "question": "What is a checked exception?",
+        "options": [
+          "An exception checked at compile time",
+          "An exception ignored by the JVM",
+          "An exception that always stops the program",
+          "A runtime-only exception"
+        ],
+        "answer": "An exception checked at compile time",
+        "explanation": "Checked exceptions must be declared or handled, verified during compilation."
+      },
+      {
+        "id": 8,
+        "question": "What is a NullPointerException caused by?",
+        "options": [
+          "Accessing a method or field on a null reference",
+          "Dividing by zero",
+          "Accessing an invalid array index",
+          "Casting incompatible types"
+        ],
+        "answer": "Accessing a method or field on a null reference",
+        "explanation": "NullPointerException occurs when code tries to use an object reference that is null."
+      },
+      {
+        "id": 9,
+        "question": "Can multiple catch blocks be used for a single try block?",
+        "options": [
+          "Yes",
+          "No",
+          "Only with finally",
+          "Only for RuntimeException"
+        ],
+        "answer": "Yes",
+        "explanation": "Multiple catch blocks can handle different exception types thrown from the same try block."
+      },
+      {
+        "id": 10,
+        "question": "What is a custom exception in Java?",
+        "options": [
+          "A user-defined class extending Exception",
+          "A built-in JVM error",
+          "A syntax error",
+          "An interface"
+        ],
+        "answer": "A user-defined class extending Exception",
+        "explanation": "Custom exceptions are created by extending the Exception or RuntimeException class."
+      }
+    ],
+    "collections": [
+      {
+        "id": 1,
+        "question": "Which interface is the root of the Java Collections Framework?",
+        "options": [
+          "Collection",
+          "List",
+          "Set",
+          "Map"
+        ],
+        "answer": "Collection",
+        "explanation": "The Collection interface is the root interface for most collection types like List and Set."
+      },
+      {
+        "id": 2,
+        "question": "Which class allows duplicate elements and maintains insertion order?",
+        "options": [
+          "ArrayList",
+          "HashSet",
+          "TreeSet",
+          "HashMap"
+        ],
+        "answer": "ArrayList",
+        "explanation": "ArrayList is a resizable array implementation that allows duplicates and preserves order."
+      },
+      {
+        "id": 3,
+        "question": "Which collection does not allow duplicate elements?",
+        "options": [
+          "HashSet",
+          "ArrayList",
+          "LinkedList",
+          "Vector"
+        ],
+        "answer": "HashSet",
+        "explanation": "HashSet stores unique elements and does not allow duplicates."
+      },
+      {
+        "id": 4,
+        "question": "Which interface represents key-value pairs in Java?",
+        "options": [
+          "Map",
+          "List",
+          "Set",
+          "Queue"
+        ],
+        "answer": "Map",
+        "explanation": "The Map interface represents a collection of key-value pairs like HashMap and TreeMap."
+      },
+      {
+        "id": 5,
+        "question": "Which class maintains elements in sorted order?",
+        "options": [
+          "TreeSet",
+          "HashSet",
+          "ArrayList",
+          "LinkedList"
+        ],
+        "answer": "TreeSet",
+        "explanation": "TreeSet stores elements in a sorted, ascending order by default."
+      },
+      {
+        "id": 6,
+        "question": "What is the main difference between ArrayList and LinkedList?",
+        "options": [
+          "ArrayList uses a dynamic array; LinkedList uses nodes",
+          "LinkedList is faster for random access",
+          "ArrayList cannot store objects",
+          "LinkedList doesn't allow duplicates"
+        ],
+        "answer": "ArrayList uses a dynamic array; LinkedList uses nodes",
+        "explanation": "ArrayList is backed by an array while LinkedList uses a doubly linked list structure."
+      },
+      {
+        "id": 7,
+        "question": "Which method adds an element to an ArrayList?",
+        "options": [
+          "add()",
+          "append()",
+          "insert()",
+          "push()"
+        ],
+        "answer": "add()",
+        "explanation": "The add() method is used to insert an element into a List."
+      },
+      {
+        "id": 8,
+        "question": "Which collection class implements a FIFO structure?",
+        "options": [
+          "Queue",
+          "Stack",
+          "Set",
+          "Map"
+        ],
+        "answer": "Queue",
+        "explanation": "Queue interfaces typically follow First-In-First-Out (FIFO) ordering."
+      },
+      {
+        "id": 9,
+        "question": "Which class is used to iterate over a collection?",
+        "options": [
+          "Iterator",
+          "Enumerator",
+          "Cursor",
+          "Pointer"
+        ],
+        "answer": "Iterator",
+        "explanation": "The Iterator interface provides methods to traverse a collection sequentially."
+      },
+      {
+        "id": 10,
+        "question": "Which HashMap method retrieves a value using its key?",
+        "options": [
+          "get()",
+          "fetch()",
+          "find()",
+          "retrieve()"
+        ],
+        "answer": "get()",
+        "explanation": "The get() method returns the value associated with a specified key in a HashMap."
+      }
+    ]
+  },
+  "frontend": {
+    "html": [
+      {
+        "id": 1,
+        "question": "What does HTML stand for?",
+        "options": [
+          "HyperText Markup Language",
+          "HighText Machine Language",
+          "HyperTransfer Markup Language",
+          "Home Tool Markup Language"
+        ],
+        "answer": "HyperText Markup Language",
+        "explanation": "HTML stands for HyperText Markup Language, used to structure web content."
+      },
+      {
+        "id": 2,
+        "question": "Which tag is used to create a hyperlink?",
+        "options": [
+          "<a>",
+          "<link>",
+          "<href>",
+          "<url>"
+        ],
+        "answer": "<a>",
+        "explanation": "The anchor tag <a> with an href attribute is used to create hyperlinks."
+      },
+      {
+        "id": 3,
+        "question": "Which tag defines the largest heading?",
+        "options": [
+          "<h1>",
+          "<h6>",
+          "<head>",
+          "<heading>"
+        ],
+        "answer": "<h1>",
+        "explanation": "<h1> represents the highest-level, largest heading in HTML."
+      },
+      {
+        "id": 4,
+        "question": "Which attribute specifies an alternate text for an image?",
+        "options": [
+          "alt",
+          "src",
+          "title",
+          "text"
+        ],
+        "answer": "alt",
+        "explanation": "The 'alt' attribute provides alternative text if an image cannot be displayed."
+      },
+      {
+        "id": 5,
+        "question": "Which tag is used to embed an image?",
+        "options": [
+          "<img>",
+          "<picture>",
+          "<image>",
+          "<src>"
+        ],
+        "answer": "<img>",
+        "explanation": "The <img> tag embeds images using the 'src' attribute for the image path."
+      },
+      {
+        "id": 6,
+        "question": "Which HTML element is used to define the document's metadata?",
+        "options": [
+          "<head>",
+          "<meta>",
+          "<body>",
+          "<info>"
+        ],
+        "answer": "<head>",
+        "explanation": "The <head> element contains metadata such as title, links, and scripts."
+      },
+      {
+        "id": 7,
+        "question": "Which tag is used to create an unordered list?",
+        "options": [
+          "<ul>",
+          "<ol>",
+          "<li>",
+          "<list>"
+        ],
+        "answer": "<ul>",
+        "explanation": "The <ul> tag defines an unordered (bulleted) list."
+      },
+      {
+        "id": 8,
+        "question": "Which attribute uniquely identifies an HTML element?",
+        "options": [
+          "id",
+          "class",
+          "name",
+          "key"
+        ],
+        "answer": "id",
+        "explanation": "The 'id' attribute assigns a unique identifier to an HTML element."
+      },
+      {
+        "id": 9,
+        "question": "Which tag is used to create a form in HTML?",
+        "options": [
+          "<form>",
+          "<input>",
+          "<field>",
+          "<data>"
+        ],
+        "answer": "<form>",
+        "explanation": "The <form> tag defines a section for collecting user input."
+      },
+      {
+        "id": 10,
+        "question": "Which doctype declaration is used for HTML5?",
+        "options": [
+          "<!DOCTYPE html>",
+          "<!DOCTYPE HTML5>",
+          "<!DOCTYPE html5>",
+          "<DOCTYPE html>"
+        ],
+        "answer": "<!DOCTYPE html>",
+        "explanation": "HTML5 documents are declared using the simple '<!DOCTYPE html>' statement."
+      }
+    ],
+    "css": [
+      {
+        "id": 1,
+        "question": "What does CSS stand for?",
+        "options": [
+          "Cascading Style Sheets",
+          "Creative Style Sheets",
+          "Computer Style Sheets",
+          "Colorful Style Sheets"
+        ],
+        "answer": "Cascading Style Sheets",
+        "explanation": "CSS stands for Cascading Style Sheets, used to style HTML content."
+      },
+      {
+        "id": 2,
+        "question": "Which property changes the text color in CSS?",
+        "options": [
+          "color",
+          "text-color",
+          "font-color",
+          "foreground"
+        ],
+        "answer": "color",
+        "explanation": "The 'color' property sets the text color of an element."
+      },
+      {
+        "id": 3,
+        "question": "Which selector selects elements by class name?",
+        "options": [
+          ".classname",
+          "#classname",
+          "*classname",
+          "@classname"
+        ],
+        "answer": ".classname",
+        "explanation": "A period (.) before the name selects elements with that class."
+      },
+      {
+        "id": 4,
+        "question": "Which selector selects an element by its ID?",
+        "options": [
+          "#idname",
+          ".idname",
+          "*idname",
+          "@idname"
+        ],
+        "answer": "#idname",
+        "explanation": "A hash (#) before the name selects the element with that specific ID."
+      },
+      {
+        "id": 5,
+        "question": "Which property is used to change the background color?",
+        "options": [
+          "background-color",
+          "bgcolor",
+          "color-background",
+          "background"
+        ],
+        "answer": "background-color",
+        "explanation": "The 'background-color' property sets the background color of an element."
+      },
+      {
+        "id": 6,
+        "question": "What does the CSS Box Model consist of?",
+        "options": [
+          "Margin, border, padding, content",
+          "Only margin and padding",
+          "Only border and content",
+          "Width and height only"
+        ],
+        "answer": "Margin, border, padding, content",
+        "explanation": "The box model describes an element's layout as nested content, padding, border, and margin."
+      },
+      {
+        "id": 7,
+        "question": "Which property is used to control the layout using flexible boxes?",
+        "options": [
+          "display: flex",
+          "display: block",
+          "display: grid-flex",
+          "position: flex"
+        ],
+        "answer": "display: flex",
+        "explanation": "Setting display to 'flex' enables Flexbox layout for a container's children."
+      },
+      {
+        "id": 8,
+        "question": "Which CSS property adds space inside an element's border?",
+        "options": [
+          "padding",
+          "margin",
+          "spacing",
+          "border-space"
+        ],
+        "answer": "padding",
+        "explanation": "Padding adds space between an element's content and its border."
+      },
+      {
+        "id": 9,
+        "question": "Which unit is relative to the root element's font size?",
+        "options": [
+          "rem",
+          "em",
+          "px",
+          "vh"
+        ],
+        "answer": "rem",
+        "explanation": "'rem' units are relative to the root (html) element's font size."
+      },
+      {
+        "id": 10,
+        "question": "Which property is used to make a layout responsive using breakpoints?",
+        "options": [
+          "media queries",
+          "flexbox only",
+          "grid-template",
+          "viewport"
+        ],
+        "answer": "media queries",
+        "explanation": "CSS media queries apply different styles based on device characteristics like screen width."
+      }
+    ],
+    "javascript": [
+      {
+        "id": 1,
+        "question": "Which keyword declares a block-scoped variable in JavaScript?",
+        "options": [
+          "let",
+          "var",
+          "int",
+          "define"
+        ],
+        "answer": "let",
+        "explanation": "'let' declares a variable that is scoped to the enclosing block."
+      },
+      {
+        "id": 2,
+        "question": "Which method converts a JSON string into a JavaScript object?",
+        "options": [
+          "JSON.parse()",
+          "JSON.stringify()",
+          "JSON.toObject()",
+          "Object.parse()"
+        ],
+        "answer": "JSON.parse()",
+        "explanation": "JSON.parse() converts a JSON-formatted string into a JavaScript object."
+      },
+      {
+        "id": 3,
+        "question": "Which operator checks both value and type equality?",
+        "options": [
+          "===",
+          "==",
+          "=",
+          "!="
+        ],
+        "answer": "===",
+        "explanation": "The strict equality operator '===' compares both value and type without type coercion."
+      },
+      {
+        "id": 4,
+        "question": "What is a closure in JavaScript?",
+        "options": [
+          "A function that remembers its outer scope",
+          "A way to close a browser tab",
+          "A loop construct",
+          "A type of variable"
+        ],
+        "answer": "A function that remembers its outer scope",
+        "explanation": "A closure gives a function access to variables from its enclosing scope even after that scope has closed."
+      },
+      {
+        "id": 5,
+        "question": "Which keyword declares a constant variable?",
+        "options": [
+          "const",
+          "let",
+          "var",
+          "final"
+        ],
+        "answer": "const",
+        "explanation": "'const' declares a variable whose reference cannot be reassigned."
+      },
+      {
+        "id": 6,
+        "question": "What does 'this' refer to in a regular JavaScript function?",
+        "options": [
+          "The object that called the function",
+          "The global window object always",
+          "The parent function",
+          "Undefined always"
+        ],
+        "answer": "The object that called the function",
+        "explanation": "'this' typically refers to the object that invoked the function, depending on context."
+      },
+      {
+        "id": 7,
+        "question": "Which method adds an element to the end of an array?",
+        "options": [
+          "push()",
+          "pop()",
+          "shift()",
+          "unshift()"
+        ],
+        "answer": "push()",
+        "explanation": "push() adds one or more elements to the end of an array."
+      },
+      {
+        "id": 8,
+        "question": "What is the purpose of the 'typeof' operator?",
+        "options": [
+          "To return the data type of a value",
+          "To convert a value's type",
+          "To compare two values",
+          "To declare a variable"
+        ],
+        "answer": "To return the data type of a value",
+        "explanation": "'typeof' returns a string indicating the type of the operand."
+      },
+      {
+        "id": 9,
+        "question": "Which function is used to parse a string into an integer?",
+        "options": [
+          "parseInt()",
+          "parseFloat()",
+          "Number.parse()",
+          "toInt()"
+        ],
+        "answer": "parseInt()",
+        "explanation": "parseInt() converts a string to an integer, based on the specified radix."
+      },
+      {
+        "id": 10,
+        "question": "What does the '===' vs '==' comparison difference relate to?",
+        "options": [
+          "Type coercion",
+          "Variable scope",
+          "Function hoisting",
+          "Array indexing"
+        ],
+        "answer": "Type coercion",
+        "explanation": "'==' performs type coercion before comparing, while '===' does not."
+      }
+    ],
+    "dom": [
+      {
+        "id": 1,
+        "question": "What does DOM stand for?",
+        "options": [
+          "Document Object Model",
+          "Data Object Model",
+          "Document Order Model",
+          "Display Object Model"
+        ],
+        "answer": "Document Object Model",
+        "explanation": "The DOM represents the HTML document as a tree of objects that JavaScript can manipulate."
+      },
+      {
+        "id": 2,
+        "question": "Which method selects an element by its ID?",
+        "options": [
+          "document.getElementById()",
+          "document.querySelector()",
+          "document.getElementByClass()",
+          "document.selectId()"
+        ],
+        "answer": "document.getElementById()",
+        "explanation": "getElementById() returns the element that has the specified ID attribute."
+      },
+      {
+        "id": 3,
+        "question": "Which method selects the first element matching a CSS selector?",
+        "options": [
+          "document.querySelector()",
+          "document.getElementById()",
+          "document.getElementsByClassName()",
+          "document.find()"
+        ],
+        "answer": "document.querySelector()",
+        "explanation": "querySelector() returns the first element matching the given CSS selector."
+      },
+      {
+        "id": 4,
+        "question": "Which property changes the text content of an element?",
+        "options": [
+          "textContent",
+          "innerStyle",
+          "value",
+          "content"
+        ],
+        "answer": "textContent",
+        "explanation": "The textContent property sets or returns the text content of a node."
+      },
+      {
+        "id": 5,
+        "question": "Which method creates a new HTML element?",
+        "options": [
+          "document.createElement()",
+          "document.newElement()",
+          "document.addElement()",
+          "document.makeElement()"
+        ],
+        "answer": "document.createElement()",
+        "explanation": "createElement() creates a new element node of the specified tag name."
+      },
+      {
+        "id": 6,
+        "question": "Which method appends a child node to a parent element?",
+        "options": [
+          "appendChild()",
+          "addChild()",
+          "insertChild()",
+          "attachChild()"
+        ],
+        "answer": "appendChild()",
+        "explanation": "appendChild() adds a node as the last child of a specified parent node."
+      },
+      {
+        "id": 7,
+        "question": "Which property is used to change the CSS style of an element via JavaScript?",
+        "options": [
+          "element.style",
+          "element.css",
+          "element.design",
+          "element.appearance"
+        ],
+        "answer": "element.style",
+        "explanation": "The 'style' property allows JavaScript to directly set inline CSS styles on an element."
+      },
+      {
+        "id": 8,
+        "question": "Which method removes an element from the DOM?",
+        "options": [
+          "element.remove()",
+          "element.delete()",
+          "element.destroy()",
+          "element.clear()"
+        ],
+        "answer": "element.remove()",
+        "explanation": "remove() removes the element from the DOM tree it belongs to."
+      },
+      {
+        "id": 9,
+        "question": "Which DOM property retrieves an element's CSS class list?",
+        "options": [
+          "classList",
+          "className only",
+          "classes",
+          "styleList"
+        ],
+        "answer": "classList",
+        "explanation": "classList provides methods like add(), remove(), and toggle() to manage an element's classes."
+      },
+      {
+        "id": 10,
+        "question": "Which method selects all elements matching a selector?",
+        "options": [
+          "document.querySelectorAll()",
+          "document.querySelector()",
+          "document.getElementById()",
+          "document.selectAll()"
+        ],
+        "answer": "document.querySelectorAll()",
+        "explanation": "querySelectorAll() returns a NodeList of all elements matching the given selector."
+      }
+    ],
+    "events": [
+      {
+        "id": 1,
+        "question": "Which method attaches an event handler to an element?",
+        "options": [
+          "addEventListener()",
+          "attachEvent()",
+          "onEvent()",
+          "bindEvent()"
+        ],
+        "answer": "addEventListener()",
+        "explanation": "addEventListener() registers a function to be called when a specified event occurs."
+      },
+      {
+        "id": 2,
+        "question": "Which event fires when a user clicks an element?",
+        "options": [
+          "click",
+          "mouseover",
+          "change",
+          "load"
+        ],
+        "answer": "click",
+        "explanation": "The 'click' event triggers when an element is clicked by the user."
+      },
+      {
+        "id": 3,
+        "question": "Which event fires when a page finishes loading?",
+        "options": [
+          "load",
+          "click",
+          "DOMContentLoaded only",
+          "ready"
+        ],
+        "answer": "load",
+        "explanation": "The 'load' event fires when the whole page, including images, has finished loading."
+      },
+      {
+        "id": 4,
+        "question": "Which method prevents the default behavior of an event?",
+        "options": [
+          "event.preventDefault()",
+          "event.stop()",
+          "event.cancel()",
+          "event.block()"
+        ],
+        "answer": "event.preventDefault()",
+        "explanation": "preventDefault() stops the default action associated with an event, like a form submission."
+      },
+      {
+        "id": 5,
+        "question": "Which method stops an event from propagating (bubbling) further?",
+        "options": [
+          "event.stopPropagation()",
+          "event.preventDefault()",
+          "event.stopBubble()",
+          "event.cancelBubble"
+        ],
+        "answer": "event.stopPropagation()",
+        "explanation": "stopPropagation() prevents the event from bubbling up to parent elements."
+      },
+      {
+        "id": 6,
+        "question": "Which event fires when the value of an input field changes and loses focus?",
+        "options": [
+          "change",
+          "input",
+          "click",
+          "focus"
+        ],
+        "answer": "change",
+        "explanation": "The 'change' event fires when an element's value is changed and committed by the user."
+      },
+      {
+        "id": 7,
+        "question": "Which event fires continuously as an input value changes?",
+        "options": [
+          "input",
+          "change",
+          "keydown only",
+          "blur"
+        ],
+        "answer": "input",
+        "explanation": "The 'input' event fires immediately whenever the value of an input element changes."
+      },
+      {
+        "id": 8,
+        "question": "Which event fires when an element gains focus?",
+        "options": [
+          "focus",
+          "blur",
+          "click",
+          "hover"
+        ],
+        "answer": "focus",
+        "explanation": "The 'focus' event triggers when an element becomes the active focused element."
+      },
+      {
+        "id": 9,
+        "question": "What is event delegation?",
+        "options": [
+          "Handling events at a parent level instead of individual children",
+          "Removing all event listeners",
+          "Blocking event bubbling always",
+          "Creating custom events"
+        ],
+        "answer": "Handling events at a parent level instead of individual children",
+        "explanation": "Event delegation attaches a single listener to a parent to manage events from its children."
+      },
+      {
+        "id": 10,
+        "question": "Which event fires when a key is pressed down?",
+        "options": [
+          "keydown",
+          "keyup",
+          "keypress only",
+          "click"
+        ],
+        "answer": "keydown",
+        "explanation": "The 'keydown' event fires when a keyboard key is initially pressed down."
+      }
+    ],
+    "array_methods": [
+      {
+        "id": 1,
+        "question": "Which method creates a new array with results of calling a function on every element?",
+        "options": [
+          "map()",
+          "forEach()",
+          "filter()",
+          "reduce()"
+        ],
+        "answer": "map()",
+        "explanation": "map() returns a new array containing the results of applying a function to each element."
+      },
+      {
+        "id": 2,
+        "question": "Which method creates a new array with elements that pass a test?",
+        "options": [
+          "filter()",
+          "map()",
+          "reduce()",
+          "find()"
+        ],
+        "answer": "filter()",
+        "explanation": "filter() returns a new array containing only elements that satisfy the given condition."
+      },
+      {
+        "id": 3,
+        "question": "Which method reduces an array to a single value?",
+        "options": [
+          "reduce()",
+          "map()",
+          "filter()",
+          "forEach()"
+        ],
+        "answer": "reduce()",
+        "explanation": "reduce() executes a reducer function on each element, resulting in a single accumulated value."
+      },
+      {
+        "id": 4,
+        "question": "Which method executes a function once for each array element without returning a new array?",
+        "options": [
+          "forEach()",
+          "map()",
+          "filter()",
+          "some()"
+        ],
+        "answer": "forEach()",
+        "explanation": "forEach() runs a callback for each element but does not return a new array."
+      },
+      {
+        "id": 5,
+        "question": "Which method returns the first element that satisfies a condition?",
+        "options": [
+          "find()",
+          "filter()",
+          "some()",
+          "indexOf()"
+        ],
+        "answer": "find()",
+        "explanation": "find() returns the first element in the array that satisfies the provided testing function."
+      },
+      {
+        "id": 6,
+        "question": "Which method checks if at least one element passes a test?",
+        "options": [
+          "some()",
+          "every()",
+          "find()",
+          "includes()"
+        ],
+        "answer": "some()",
+        "explanation": "some() returns true if at least one array element satisfies the given condition."
+      },
+      {
+        "id": 7,
+        "question": "Which method checks if all elements pass a test?",
+        "options": [
+          "every()",
+          "some()",
+          "filter()",
+          "map()"
+        ],
+        "answer": "every()",
+        "explanation": "every() returns true only if all elements in the array satisfy the given condition."
+      },
+      {
+        "id": 8,
+        "question": "Which method checks whether an array includes a certain value?",
+        "options": [
+          "includes()",
+          "indexOf() only",
+          "contains()",
+          "has()"
+        ],
+        "answer": "includes()",
+        "explanation": "includes() returns true if the array contains the specified value."
+      },
+      {
+        "id": 9,
+        "question": "Which method joins all elements of an array into a string?",
+        "options": [
+          "join()",
+          "concat()",
+          "merge()",
+          "toString() only"
+        ],
+        "answer": "join()",
+        "explanation": "join() concatenates all array elements into a single string, separated by a specified separator."
+      },
+      {
+        "id": 10,
+        "question": "Which method adds one or more elements to the beginning of an array?",
+        "options": [
+          "unshift()",
+          "push()",
+          "shift()",
+          "splice()"
+        ],
+        "answer": "unshift()",
+        "explanation": "unshift() adds elements to the start of an array and returns its new length."
+      }
+    ],
+    "fetch_api": [
+      {
+        "id": 1,
+        "question": "Which function is used to make HTTP requests in modern JavaScript?",
+        "options": [
+          "fetch()",
+          "ajax()",
+          "request()",
+          "http()"
+        ],
+        "answer": "fetch()",
+        "explanation": "The fetch() function initiates a network request and returns a Promise."
+      },
+      {
+        "id": 2,
+        "question": "What does fetch() return?",
+        "options": [
+          "A Promise",
+          "A callback",
+          "An XMLHttpRequest object",
+          "A string"
+        ],
+        "answer": "A Promise",
+        "explanation": "fetch() returns a Promise that resolves to the Response object of the request."
+      },
+      {
+        "id": 3,
+        "question": "Which method converts a fetch Response body into JSON?",
+        "options": [
+          "response.json()",
+          "response.parse()",
+          "JSON.parse(response)",
+          "response.toJSON()"
+        ],
+        "answer": "response.json()",
+        "explanation": "response.json() reads the response stream and parses it as JSON, returning a Promise."
+      },
+      {
+        "id": 4,
+        "question": "How do you handle errors when using fetch() with async/await?",
+        "options": [
+          "try/catch block",
+          "onError() callback",
+          ".fail() method",
+          "error() function"
+        ],
+        "answer": "try/catch block",
+        "explanation": "Wrapping await fetch() calls in try/catch allows catching network or parsing errors."
+      },
+      {
+        "id": 5,
+        "question": "Which HTTP method is used by default in a fetch() call?",
+        "options": [
+          "GET",
+          "POST",
+          "PUT",
+          "DELETE"
+        ],
+        "answer": "GET",
+        "explanation": "If no method is specified, fetch() defaults to sending a GET request."
+      },
+      {
+        "id": 6,
+        "question": "How do you send a POST request with JSON data using fetch()?",
+        "options": [
+          "Pass method and body in the options object",
+          "Use fetch.post()",
+          "Use XMLHttpRequest instead",
+          "Fetch only supports GET"
+        ],
+        "answer": "Pass method and body in the options object",
+        "explanation": "You configure fetch() with { method: 'POST', body: JSON.stringify(data) } to send JSON data."
+      },
+      {
+        "id": 7,
+        "question": "Which property of the Response object indicates if the request succeeded?",
+        "options": [
+          "response.ok",
+          "response.success",
+          "response.status_ok",
+          "response.valid"
+        ],
+        "answer": "response.ok",
+        "explanation": "response.ok is true if the HTTP status code is in the range 200-299."
+      },
+      {
+        "id": 8,
+        "question": "How do you set request headers in a fetch() call?",
+        "options": [
+          "Using the 'headers' option",
+          "Using response.setHeader()",
+          "Headers cannot be set in fetch",
+          "Using fetch.headers()"
+        ],
+        "answer": "Using the 'headers' option",
+        "explanation": "The 'headers' property in the fetch options object lets you specify custom request headers."
+      },
+      {
+        "id": 9,
+        "question": "What keyword is used with fetch() to pause execution until the Promise resolves?",
+        "options": [
+          "await",
+          "async",
+          "then",
+          "yield"
+        ],
+        "answer": "await",
+        "explanation": "'await' pauses execution of an async function until the Promise returned by fetch() settles."
+      },
+      {
+        "id": 10,
+        "question": "Which method is used to chain a callback after a fetch() Promise resolves, without async/await?",
+        "options": [
+          ".then()",
+          ".finally() only",
+          ".resolve()",
+          ".chain()"
+        ],
+        "answer": ".then()",
+        "explanation": ".then() attaches a callback to be executed once the Promise resolves successfully."
+      }
+    ]
+  }
+}
