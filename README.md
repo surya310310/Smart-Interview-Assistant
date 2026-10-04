@@ -1,76 +1,125 @@
 # Smart Interview Preparation Assistant
 
-A full-stack interview prep platform for Python, Java, and Frontend Developer roles — practice by topic, take timed quizzes, bookmark tough questions, and track your progress.
+## About the Project
 
-Built entirely with **Python's standard library** and **vanilla HTML/CSS/JS**. No frameworks. No database. No external APIs.
+Smart Interview Preparation Assistant is a web-based application that I developed to help students and freshers prepare for technical interviews.
 
----
+The application provides interview questions for Python, Java, and Frontend development. Users can practice questions, attend quizzes, save important questions, search for questions, and check their quiz performance.
 
 ## Features
 
-- 📊 **Dashboard** — total questions, attempted, correct answers, average score
-- 🎯 **Practice Mode** — untimed, instant feedback with explanations
-- ⏱ **Quiz Mode** — 10 random questions, 30-second timer per question, auto-scored
-- 🔖 **Bookmarks** — save tricky questions and revisit them anytime
-- 📈 **Progress Tracking** — full history of every quiz attempt
-- 🔍 **Live Search** — find any question by keyword, topic, or role
-- 📱 **Responsive UI** — works on desktop, tablet, and mobile
+- Practice interview questions topic by topic
+- Get answers and explanations while practicing
+- Take a timed quiz with random questions
+- Save important questions using bookmarks
+- Search questions by keyword
+- View previous quiz results
+- Track quiz scores and performance
+- Responsive design for desktop and mobile
 
----
+## Technologies Used
 
-## Tech Stack
+### Frontend
+- HTML
+- CSS
+- JavaScript
 
-| Layer    | Technology |
-|----------|------------|
-| Backend  | Python (`http.server`, `BaseHTTPRequestHandler`) |
-| Storage  | JSON files (`questions.json`, `results.json`, `bookmarks.json`) |
-| Frontend | HTML5, CSS3, Vanilla JavaScript |
+### Backend
+- Python
 
----
+### Data Storage
+- JSON files
 
-## Content
+## Interview Topics
 
-**270 interview questions** across 27 topics:
+### Python
+- Python Basics
+- Data Types
+- Operators
+- Conditions
+- Loops
+- Functions
+- Lists
+- Tuples
+- Sets
+- Dictionaries
+- OOP
+- Exception Handling
+- File Handling
+- NumPy
 
-- **Python** — Basics, Data Types, Operators, Conditionals, Loops, Functions, Lists, Tuples, Sets, Dictionaries, OOP, Exception Handling, File Handling, NumPy
-- **Java** — Basics, OOP, Arrays, Strings, Exception Handling, Collections
-- **Frontend** — HTML, CSS, JavaScript, DOM, Events, Array Methods, Fetch API
+### Java
+- Java Basics
+- OOP
+- Arrays
+- Strings
+- Exception Handling
+- Collections
 
----
+### Frontend
+- HTML
+- CSS
+- JavaScript
+- DOM
+- Events
+- Array Methods
+- Fetch API
 
-## Run It
+## How to Run the Project
+
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Run the following command:
 
 ```bash
 python server.py
 ```
 
-Open **http://localhost:8000** — that's it. No installs, no build step.
+5. Open the following address in your browser:
 
----
-
-## Project Structure
-
+```text
+http://localhost:8000
 ```
+
+## Project Files
+
+```text
 smart-interview-assistant/
-├── server.py         # Backend API + static file server
-├── questions.json     # 270 questions
-├── results.json       # Quiz history
-├── bookmarks.json     # Saved questions
-├── index.html          # App shell
-├── style.css           # Styling
-├── script.js            # App logic
+│
+├── server.py
+├── questions.json
+├── results.json
+├── bookmarks.json
+├── index.html
+├── style.css
+├── script.js
 └── README.md
 ```
 
----
+## What I Learned
 
-## API Routes
+While developing this project, I worked with:
 
-| Method | Route | Description |
-|--------|-------|-------------|
-| GET | `/api/questions` | All roles/topics + counts |
-| GET | `/api/questions?role=python&topic=loops` | Questions in a topic |
-| GET | `/api/questions?role=python&topic=loops&quiz=true` | 10 random quiz questions |
-| GET | `/api/questions?search=closures` | Search questions |
-| GET / POST | `/api/results` | View / save quiz results |
-| GET / POST / DELETE | `/api/bookmarks` | View / save / remove bookmarks |
+- Python server-side programming
+- HTML and CSS page design
+- JavaScript DOM manipulation
+- Fetch API for frontend and backend communication
+- JSON file handling
+- Creating quiz and search functionality
+- Managing user quiz results and bookmarks
+- Connecting frontend with a Python backend
+
+## Future Improvements
+
+- Add user login and registration
+- Add a database for storing user data
+- Add more interview questions
+- Add difficulty levels for questions
+- Add an admin panel to manage questions
+
+## Author
+
+**Sivasuriyan K**
+
+This project was developed as a learning project to improve my Python, JavaScript, and web development skills.
