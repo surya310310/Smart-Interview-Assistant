@@ -26,8 +26,8 @@ QUESTIONS_FILE = os.path.join(BASE_DIR, "questions.json")
 RESULTS_FILE = os.path.join(BASE_DIR, "results.json")
 BOOKMARKS_FILE = os.path.join(BASE_DIR, "bookmarks.json")
 
-HOST = "localhost"
-PORT = 8000
+HOST = "0.0.0.0"
+PORT = int(os.environ.get("PORT", 8000))
 
 STATIC_FILES = {
     "/": "index.html",
