@@ -6,6 +6,8 @@ Smart Interview Preparation Assistant is a web-based application that I develope
 
 The application provides interview questions for Python, Java, and Frontend development. Users can practice questions, attend quizzes, save important questions, search for questions, and check their quiz performance.
 
+Live Demo: https://smart-interview-assistant-4qvy.onrender.com/
+
 ## Features
 
 - Practice interview questions topic by topic
